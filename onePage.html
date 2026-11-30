@@ -4,436 +4,645 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Jonathan Alves — One Page | Analista de Power BI Jr</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" />
-  <link rel="stylesheet" href="css/style.css" />
-
+  <title>Jonathan Alves | Desenvolvedor de Software</title>
+  <meta name="description"
+    content="Portfólio de Jonathan Alves, desenvolvedor backend Java e Spring Boot. Projetos GoLog, Gulositos e EcoDrive." />
+  <link rel="preload" href="assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/style.css?v=2" />
 </head>
 
 <body>
-  <div class="page">
-    <!-- Header / Identidade -->
-    <section class="hero card">
-      <img class="avatar" src="img/fotoPerfil.png" alt="Foto de Jonathan Alves">
-      <div class="title">
-        <div class="brand"><i></i><strong>Nestlé | Candidato a Analista de Sistemas Jr</strong></div>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-github" viewBox="0 0 24 24">
+      <path fill="currentColor"
+        d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z" />
+    </symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24">
+      <path fill="currentColor"
+        d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z" />
+    </symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="5" width="18" height="14" rx="2" />
+        <path d="m3.5 6.5 8.5 6.5 8.5-6.5" />
+      </g>
+    </symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"
+        d="M5 3.5h3.2l1.6 4.1-2.1 1.3a11 11 0 0 0 5.4 5.4l1.3-2.1 4.1 1.6V17a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 3 5.7 2 2 0 0 1 5 3.5Z" />
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+        d="M7 17 17 7M9 7h8v8" />
+    </symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+        d="m15 6-6 6 6 6" />
+    </symbol>
+    <symbol id="i-next" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+        d="m9 6 6 6-6 6" />
+    </symbol>
+    <symbol id="i-down" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+        d="M12 5v14m-6-6 6 6 6-6" />
+    </symbol>
+  </svg>
+
+  <a class="skip" href="#projetos">Pular para os projetos</a>
+
+  <header class="topbar">
+    <div class="wrap topbar__inner">
+      <a class="topbar__name" href="#inicio">Jonathan Alves</a>
+      <nav aria-label="Seções">
+        <a href="#projetos">Projetos</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#stack">Stack</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- Apresentação -->
+    <section class="hero wrap">
+      <div class="hero__text">
         <h1>Jonathan Alves</h1>
-        <p>Assistente de Depósito PL • Logística Fisica (Nestlé Araras)</p>
-        <div class="tagline">Desenvolvedor Backend | Dados e BI | Logistística | Automação | SAP | Cloud</div>
-        <div class="footer">
-          <a class="btn btn--accent" href="#projetos">Ver projetos</a>
-          <a class="btn" href="#experiencia">Experiência</a>
-          <a class="btn" href="#skills">Competências</a>
-          <a class="btn" href="#contato">Contato</a>
+        <p class="hero__role">Desenvolvedor de software · Java, Spring Boot, SQL e Cloud</p>
+        <p class="hero__pitch">Desenvolvo aplicações utilizando Java, Spring Boot, APIs REST, PostgreSQL e Docker, com
+          publicação em nuvem e front-end em React. Desde 2022, atuo na Nestlé com SAP ERP e BI, acumulando experiência
+          prática em processos logísticos, Supply Chain e regras de negócio. Essa vivência me permite compreender
+          necessidades operacionais, levantar requisitos e transformar desafios reais do negócio em soluções de
+          software.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#projetos">Ver projetos
+            <svg class="ico" aria-hidden="true">
+              <use href="#i-down" />
+            </svg></a>
+          <a class="btn" href="https://github.com/jonathanAlves2000" target="_blank" rel="noopener">
+            <svg class="ico" aria-hidden="true">
+              <use href="#i-github" />
+            </svg>GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/jonathan-alves-408283183/" target="_blank" rel="noopener">
+            <svg class="ico" aria-hidden="true">
+              <use href="#i-linkedin" />
+            </svg>LinkedIn</a>
+          <a class="btn" href="mailto:jonathanmatheusalves@gmail.com">
+            <svg class="ico" aria-hidden="true">
+              <use href="#i-mail" />
+            </svg>E-mail</a>
+        </div>
+        <dl class="facts">
+          <div>
+            <dt>Objetivo</dt>
+            <dd>Desenvolvedor Júnior na TOTVS</dd>
+          </div>
+          <div>
+            <dt>Formação</dt>
+            <dd>Sistemas de Informação, conclusão em 2026</dd>
+          </div>
+          <div>
+            <dt>Local</dt>
+            <dd>Araras/SP</dd>
+          </div>
+        </dl>
+      </div>
+      <figure class="hero__photo">
+        <img src="img/fotoPerfil.jpg" width="338" height="600" alt="Foto de Jonathan Alves" />
+      </figure>
+    </section>
+
+    <!-- Projetos -->
+    <section class="section" id="projetos" aria-labelledby="projetos-titulo">
+      <div class="wrap">
+        <header class="section__head">
+          <h2 id="projetos-titulo">Projetos</h2>
+          <p>Sistemas em que trabalhei do levantamento de requisitos, modelagem do banco, arquitetura ao deploy, sozinho
+            ou em equipe.</p>
+        </header>
+
+        <!-- GoLog -->
+        <article class="project project--featured" aria-labelledby="golog-titulo">
+          <div class="project__body">
+            <h3 id="golog-titulo">GoLog</h3>
+            <p class="project__meta"><span>TCC em equipe</span><span>API REST e back-end</span></p>
+            <p class="project__lede">Plataforma de logística e monitoramento: planeja rotas otimizadas para a frota,
+              acompanha cada viagem e compara o planejado com o executado.</p>
+            <ul class="project__points">
+              <li>API REST que gerencia frota, veículos, cargas, remessas e paradas, com autenticação e documentação,
+                publicada em servidor Linux na Oracle Cloud com Docker Compose.</li>
+              <li>Integração com a Google Route Optimization API para gerar rotas com vários veículos e cargas,
+                respeitando peso, volume, janelas de entrega, escala de trabalho e tipo de carga.</li>
+              <li>Cálculo de custo e do SLA de cada entrega, com chegada detectada automaticamente.</li>
+            </ul>
+            <ul class="stack" aria-label="Tecnologias do GoLog">
+              <li>Java</li>
+              <li>Spring Boot</li>
+              <li>PostgreSQL</li>
+              <li>React</li>
+              <li>Docker</li>
+              <li>Oracle Cloud</li>
+              <li>Google Route Optimization API</li>
+            </ul>
+            <ul class="repos" aria-label="Repositórios do GoLog no GitHub">
+              <li><a class="link" href="https://github.com/jonathanAlves2000/GoLogAPI" target="_blank"
+                  rel="noopener">GoLogAPI<svg class="ico" aria-hidden="true">
+                    <use href="#i-arrow" />
+                  </svg></a></li>
+              <li><a class="link" href="https://github.com/lgs8Lucas/GoLogWeb" target="_blank"
+                  rel="noopener">GoLogWeb<svg class="ico" aria-hidden="true">
+                    <use href="#i-arrow" />
+                  </svg></a></li>
+              <li><a class="link" href="https://github.com/lgs8Lucas/GoLogApp" target="_blank"
+                  rel="noopener">GoLogApp<svg class="ico" aria-hidden="true">
+                    <use href="#i-arrow" />
+                  </svg></a></li>
+            </ul>
+          </div>
+
+          <div class="gallery" data-gallery>
+            <figure class="gallery__stage">
+              <a class="gallery__open" href="img/golog/1_telemetriaGoLog.png" target="_blank" rel="noopener"
+                aria-label="Abrir imagem em tamanho real">
+                <img class="gallery__main" src="img/golog/1_telemetriaGoLog.png" width="1863" height="934"
+                  alt="GoLog: telemetria da frota no mapa" />
+              </a>
+              <figcaption class="gallery__caption">Telemetria: frota em rota no mapa, em tempo real.</figcaption>
+            </figure>
+            <ul class="gallery__thumbs" role="list" style="--cols: 9">
+              <li><button type="button" aria-pressed="true" aria-label="Imagem 1: GoLog: telemetria da frota no mapa"
+                  data-src="img/golog/1_telemetriaGoLog.png" data-w="1863" data-h="934"
+                  data-caption="Telemetria: frota em rota no mapa, em tempo real.">
+                  <img src="img/golog/1_telemetriaGoLog.png" alt="" loading="lazy" /></button></li>
+              <li><button type="button" aria-pressed="false"
+                  aria-label="Imagem 2: GoLog: tela de otimizar e planejar rotas" data-src="img/golog/2_otimização.png"
+                  data-w="782" data-h="846"
+                  data-caption="Otimização de rotas: perfil de custos, estratégia, remessas e escalas selecionadas.">
+                  <img src="img/golog/2_otimização.png" alt="" loading="lazy" /></button></li>
+              <li><button type="button" aria-pressed="false"
+                  aria-label="Imagem 3: GoLog: acompanhamento de uma viagem no mapa, com distância, tempo e custo estimado"
+                  data-src="img/golog/3_monitoramentoViagemGolog.png" data-w="1278" data-h="844"
+                  data-caption="Acompanhamento da viagem: rota no mapa, custo e tempo previstos.">
+                  <img src="img/golog/3_monitoramentoViagemGolog.png" alt="" loading="lazy" /></button></li>
+              <li><button type="button" aria-pressed="false"
+                  aria-label="Imagem 4: GoLog: tela de regras, custos e morfologia de rota"
+                  data-src="img/golog/4_regrasGoLog.png" data-w="1854" data-h="937"
+                  data-caption="Regras, custos e morfologia de rota configuráveis por empresa.">
+                  <img src="img/golog/4_regrasGoLog.png" alt="" loading="lazy" /></button></li>
+              <li><button type="button" aria-pressed="false"
+                  aria-label="Imagem 5: GoLog: escalas de trabalho e jornadas" data-src="img/golog/5_escalaTrabalho.png"
+                  data-w="1864" data-h="936"
+                  data-caption="Escalas de trabalho e jornadas de motoristas, veículos e turnos.">
+                  <img src="img/golog/5_escalaTrabalho.png" alt="" loading="lazy" /></button></li>
+              <li><button type="button" aria-pressed="false"
+                  aria-label="Imagem 6: GoLog: documentação da API no Swagger" data-src="img/golog/6_swagger.png"
+                  data-w="1864" data-h="944"
+                  data-caption="Documentação da API no Swagger: autenticação JWT e multi-tenant.">
+                  <img src="img/golog/6_swagger.png" alt="" loading="lazy" /></button></li>
+              <li><button type="button" aria-pressed="false" aria-label="Imagem 7: GoLog: diagrama de arquitetura"
+                  data-src="img/golog/7_arquiteturaGoLog.png" data-w="1635" data-h="1058"
+                  data-caption="Arquitetura: API Spring Boot e PostgreSQL em Docker Compose na Oracle Cloud.">
+                  <img src="img/golog/7_arquiteturaGoLog.png" alt="" loading="lazy" /></button></li>
+              <li><button type="button" aria-pressed="false" aria-label="Imagem 8: GoLog: modelo do banco de dados"
+                  data-src="img/golog/8_gologdb.png" data-w="1794" data-h="1149"
+                  data-caption="Modelo relacional do banco de dados.">
+                  <img src="img/golog/8_gologdb.png" alt="" loading="lazy" /></button></li>
+              <li><button type="button" aria-pressed="false"
+                  aria-label="Imagem 9: Equipe do GoLog na apresentação do TCC" data-src="img/golog/9_golog.jpg"
+                  data-w="800" data-h="827" data-caption="Apresentação do TCC com a equipe.">
+                  <img src="img/golog/9_golog.jpg" alt="" loading="lazy" /></button></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Gulositos -->
+        <article class="project project--featured" aria-labelledby="gulositos-titulo">
+          <div class="project__body">
+            <h3 id="gulositos-titulo">Gulositos</h3>
+            <p class="project__meta"><span>Projeto individual</span><span>API, banco e deploy</span></p>
+            <p class="project__lede">ERP web de gestão comercial para uma doceria: do cadastro de insumos ao preço de
+              venda, com o estoque baixando a cada venda.</p>
+            <ul class="project__points">
+              <li>API REST com cadastro de produtos, insumos, fornecedores, clientes, estoque e vendas.</li>
+              <li>Banco relacional modelado do zero, publicado com Docker Compose e NGINX e integrado a um front-end
+                em React.</li>
+            </ul>
+            <ul class="stack" aria-label="Tecnologias do Gulositos">
+              <li>Java</li>
+              <li>Spring Boot</li>
+              <li>PostgreSQL</li>
+              <li>React</li>
+              <li>Docker</li>
+              <li>NGINX</li>
+            </ul>
+          </div>
+
+          <div class="gallery gallery--wide" data-gallery>
+            <figure class="gallery__stage">
+              <a class="gallery__open" href="img/gulositos/1_login.png" target="_blank" rel="noopener"
+                aria-label="Abrir imagem em tamanho real">
+                <img class="gallery__main" src="img/gulositos/1_login.png" width="1864" height="944"
+                  alt="Gulositos: tela de login" />
+              </a>
+              <figcaption class="gallery__caption">Tela de login do sistema.</figcaption>
+            </figure>
+            <ul class="gallery__thumbs" role="list" style="--cols: 4">
+              <li><button type="button" aria-pressed="true" aria-label="Imagem 1: Gulositos: tela de login"
+                  data-src="img/gulositos/1_login.png" data-w="1864" data-h="944"
+                  data-caption="Tela de login do sistema.">
+                  <img src="img/gulositos/1_login.png" alt="" loading="lazy" /></button></li>
+              <li><button type="button" aria-pressed="false"
+                  aria-label="Imagem 2: Gulositos: painel de controle com faturamento diário, produtos ativos, status do estoque e margem média"
+                  data-src="img/gulositos/2_home2.png" data-w="1862" data-h="940"
+                  data-caption="Painel de controle: faturamento, estoque e margem média (dados de demonstração).">
+                  <img src="img/gulositos/2_home2.png" alt="" loading="lazy" /></button></li>
+              <li><button type="button" aria-pressed="false"
+                  aria-label="Imagem 3: Gulositos: tela de custo de produção com insumos do produto"
+                  data-src="img/gulositos/3_custoProdução3.png" data-w="1862" data-h="940"
+                  data-caption="Custo de produção: insumos, mão de obra e custos variáveis de cada produto, com custo unitário.">
+                  <img src="img/gulositos/3_custoProdução3.png" alt="" loading="lazy" /></button></li>
+              <li><button type="button" aria-pressed="false"
+                  aria-label="Imagem 4: Gulositos: documentação da API no Swagger"
+                  data-src="img/gulositos/4_swagger.png" data-w="1864" data-h="936"
+                  data-caption="Documentação da API no Swagger: autenticação por token e endpoints de custos.">
+                  <img src="img/gulositos/4_swagger.png" alt="" loading="lazy" /></button></li>
+            </ul>
+          </div>
+
+          <div class="rules rules--row" aria-label="Regras de negócio do Gulositos">
+            <h4>Regras de negócio implementadas</h4>
+            <ol class="flow">
+              <li>
+                <strong>Ficha técnica</strong>
+                <span>Cada produto lista os insumos e as quantidades que consome.</span>
+              </li>
+              <li>
+                <strong>Custo do produto</strong>
+                <span>Insumos somados ao rateio dos custos fixos e variáveis.</span>
+              </li>
+              <li>
+                <strong>Margem de lucro</strong>
+                <span>Calculada sobre o preço de venda definido.</span>
+              </li>
+              <li>
+                <strong>Venda</strong>
+                <span>Baixa automática do estoque, lote a lote.</span>
+              </li>
+            </ol>
+            <p class="rules__note">Controle de estoque por lote: a venda é bloqueada quando não há saldo suficiente.</p>
+          </div>
+        </article>
+
+        <!-- EcoDrive -->
+        <article class="project project--split project--reverse" aria-labelledby="ecodrive-titulo">
+          <div class="project__body">
+            <h3 id="ecodrive-titulo">EcoDrive</h3>
+            <p class="project__meta"><span>Projeto em equipe</span><span>Aplicativo Flutter</span></p>
+            <p class="project__lede">Aplicativo de direção sustentável que lê os dados do veículo e mostra ao
+              motorista como reduzir consumo e emissões.</p>
+            <ul class="project__points">
+              <li>Leitura em tempo real de velocidade, RPM, acelerador e distância via OBD-II por Bluetooth.</li>
+              <li>Classificação de cada rota do motorista por métricas de direção ecológica.</li>
+              <li>Histórico local em SQLite e relatórios de hábitos de condução.</li>
+            </ul>
+            <ul class="stack" aria-label="Tecnologias do EcoDrive">
+              <li>Flutter</li>
+              <li>Dart</li>
+              <li>SQLite</li>
+              <li>OBD-II</li>
+            </ul>
+            <a class="link" href="https://github.com/lgs8Lucas/ecoDrive" target="_blank" rel="noopener">
+              EcoDrive<svg class="ico" aria-hidden="true">
+                <use href="#i-arrow" />
+              </svg></a>
+          </div>
+
+          <div class="eco-media">
+            <div class="phones">
+              <img src="img/ecodrive/app7.jpg" width="794" height="1600"
+                alt="EcoDrive: viagem em andamento com conta-giros, emissão de CO2 e consumo" loading="lazy" />
+              <img src="img/ecodrive/app8.jpg" width="799" height="1600"
+                alt="EcoDrive: conexão com o OBD-II e histórico de viagens" loading="lazy" />
+              <img src="img/ecodrive/app9.jpg" width="807" height="1600" alt="EcoDrive: relatório de uma viagem"
+                loading="lazy" />
+            </div>
+            <div class="eco-photos">
+              <img src="img/ecodrive/app5.jpg" width="514" height="898" alt="EcoDrive em uso dentro do carro, à noite"
+                loading="lazy" />
+              <img src="img/ecodrive/app1.jpeg" width="960" height="1280"
+                alt="Equipe do EcoDrive na apresentação do projeto" loading="lazy" />
+            </div>
+            <p class="eco-caption">Viagem em andamento, conexão OBD-II e relatório. Abaixo, o app em uso no carro e a
+              apresentação com a equipe.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- BI na Nestlé -->
+    <section class="section section--tint" id="bi" aria-labelledby="bi-titulo">
+      <div class="wrap">
+        <header class="section__head">
+          <h2 id="bi-titulo">BI e automação na Nestlé</h2>
+          <p>Painéis em Power BI e automações em Python, Selenium e VBA que uso no dia a dia da operação logística em
+            Araras. Os relatórios são internos; aqui estão as telas.</p>
+        </header>
+        <ul class="bi" role="list">
+          <li>
+            <div class="carousel" data-carousel role="region" aria-roledescription="carrossel"
+              aria-label="Telas: Tempo de permanência de veículos">
+              <div class="carousel__track" tabindex="0">
+                <figure class="carousel__slide" aria-label="1 de 3">
+                  <img src="img/bi/apresentacao.jpg" width="1600" height="900"
+                    alt="Painel ANDON exibido na operação durante apresentação à equipe" loading="lazy" />
+                </figure>
+                <figure class="carousel__slide" aria-label="2 de 3">
+                  <img src="img/bi/PainelOperacional.jpg" width="1280" height="720"
+                    alt="Painel da operação de recepção: veículos por área e pátio externo com tempo de permanência"
+                    loading="lazy" />
+                </figure>
+                <figure class="carousel__slide" aria-label="3 de 3">
+                  <img src="img/bi/TempoPermanencia.jpg" width="1280" height="720"
+                    alt="Painel da expedição: veículos carregados e tempo de permanência por dia" loading="lazy" />
+                </figure>
+              </div>
+              <div class="carousel__bar">
+                <span class="carousel__count" aria-live="polite"><b>1</b> / 3</span>
+                <button type="button" class="carousel__btn" data-dir="-1" aria-label="Imagem anterior"><svg class="ico"
+                    aria-hidden="true">
+                    <use href="#i-prev" />
+                  </svg></button>
+                <button type="button" class="carousel__btn" data-dir="1" aria-label="Próxima imagem"><svg class="ico"
+                    aria-hidden="true">
+                    <use href="#i-next" />
+                  </svg></button>
+              </div>
+            </div>
+            <h3>Tempo de permanência de veículos</h3>
+            <p>Painel ANDON com o tempo e o custo de estadia de cada veículo na expedição e no recebimento.</p>
+            <p class="bi__tools">Power BI · Selenium</p>
+          </li>
+          <li>
+            <div class="carousel" data-carousel role="region" aria-roledescription="carrossel"
+              aria-label="Telas: Comportamento de veículos na fábrica">
+              <div class="carousel__track" tabindex="0">
+                <figure class="carousel__slide" aria-label="1 de 2">
+                  <img src="img/bi/Agendas1.png" width="1580" height="749"
+                    alt="Veículos agendados e chegadas na planta por dia" loading="lazy" />
+                </figure>
+                <figure class="carousel__slide" aria-label="2 de 2">
+                  <img src="img/bi/Agenda2.png" width="1584" height="585"
+                    alt="Janelas de agendamento, atendimento à agenda e tempo de permanência na expedição"
+                    loading="lazy" />
+                </figure>
+              </div>
+              <div class="carousel__bar">
+                <span class="carousel__count" aria-live="polite"><b>1</b> / 2</span>
+                <button type="button" class="carousel__btn" data-dir="-1" aria-label="Imagem anterior"><svg class="ico"
+                    aria-hidden="true">
+                    <use href="#i-prev" />
+                  </svg></button>
+                <button type="button" class="carousel__btn" data-dir="1" aria-label="Próxima imagem"><svg class="ico"
+                    aria-hidden="true">
+                    <use href="#i-next" />
+                  </svg></button>
+              </div>
+            </div>
+            <h3>Comportamento de veículos na fábrica</h3>
+            <p>Chegada, carregamento e cumprimento das janelas de coleta, usado nas reuniões DOR, MOR e WOR.</p>
+            <p class="bi__tools">Power BI · Selenium</p>
+          </li>
+          <li>
+            <div class="carousel" data-carousel role="region" aria-roledescription="carrossel"
+              aria-label="Telas: Ocupação de produto terminado">
+              <div class="carousel__track" tabindex="0">
+                <figure class="carousel__slide" aria-label="1 de 3">
+                  <img src="img/bi/Ocupacao1.jpg" width="1591" height="651"
+                    alt="Ocupação por curva ABC e por tipo de armazenagem" loading="lazy" />
+                </figure>
+                <figure class="carousel__slide" aria-label="2 de 3">
+                  <img src="img/bi/Ocupacao2.jpg" width="1597" height="836"
+                    alt="Mapa de ocupação por posição no depósito" loading="lazy" />
+                </figure>
+                <figure class="carousel__slide" aria-label="3 de 3">
+                  <img src="img/bi/Ocupacao3.jpg" width="1596" height="709"
+                    alt="Relação do estoque com ocupação e perda por posição" loading="lazy" />
+                </figure>
+              </div>
+              <div class="carousel__bar">
+                <span class="carousel__count" aria-live="polite"><b>1</b> / 3</span>
+                <button type="button" class="carousel__btn" data-dir="-1" aria-label="Imagem anterior"><svg class="ico"
+                    aria-hidden="true">
+                    <use href="#i-prev" />
+                  </svg></button>
+                <button type="button" class="carousel__btn" data-dir="1" aria-label="Próxima imagem"><svg class="ico"
+                    aria-hidden="true">
+                    <use href="#i-next" />
+                  </svg></button>
+              </div>
+            </div>
+            <h3>Ocupação de produto terminado</h3>
+            <p>Dados do SAP tratados para achar posições mal aproveitadas no armazém e reagrupar produtos.</p>
+            <p class="bi__tools">SAP · Power BI · VBA</p>
+          </li>
+          <li>
+            <div class="carousel" data-carousel role="region" aria-roledescription="carrossel"
+              aria-label="Telas: Custo com estadia de veículos">
+              <div class="carousel__track" tabindex="0">
+                <figure class="carousel__slide" aria-label="1 de 2">
+                  <img src="img/bi/Estadia1.png" width="1588" height="653"
+                    alt="Custo potencial de estadia e motivos de atraso" loading="lazy" />
+                </figure>
+                <figure class="carousel__slide" aria-label="2 de 2">
+                  <img src="img/bi/Estadia2.png" width="1587" height="834"
+                    alt="Custo por tipo de armazenagem, material, fornecedor e transportador" loading="lazy" />
+                </figure>
+              </div>
+              <div class="carousel__bar">
+                <span class="carousel__count" aria-live="polite"><b>1</b> / 2</span>
+                <button type="button" class="carousel__btn" data-dir="-1" aria-label="Imagem anterior"><svg class="ico"
+                    aria-hidden="true">
+                    <use href="#i-prev" />
+                  </svg></button>
+                <button type="button" class="carousel__btn" data-dir="1" aria-label="Próxima imagem"><svg class="ico"
+                    aria-hidden="true">
+                    <use href="#i-next" />
+                  </svg></button>
+              </div>
+            </div>
+            <h3>Custo com estadia de veículos</h3>
+            <p>Custo por fornecedor, transportadora, material e dia da semana, com os principais motivos de atraso.</p>
+            <p class="bi__tools">SAP · Power BI · VBA</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Experiência e formação -->
+    <section class="section" id="experiencia" aria-labelledby="exp-titulo">
+      <div class="wrap two-col">
+        <div>
+          <h2 id="exp-titulo">Experiência</h2>
+          <div class="entry">
+            <div class="entry__head">
+              <h3>Nestlé</h3>
+              <span class="entry__date">2022 – atual</span>
+            </div>
+            <p class="entry__role">Assistente de Depósito Pleno, processos logísticos · Araras/SP</p>
+            <ul>
+              <li>Desenvolvo BI em Power BI, aplicativos em Power Apps e automações em Python, Selenium e VBA, reduzindo
+                processos manuais e apoiando decisões de armazenagem e de permanência de veículos.</li>
+              <li>Opero processos no SAP ERP (WM/MM): recebimento, abastecimento de linhas, estoque, logística reversa,
+                expedição, faturamento e gestão de pátio.</li>
+              <li>Treino novos integrantes no SAP.</li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <h2>Formação</h2>
+          <div class="entry">
+            <div class="entry__head">
+              <h3>Bacharelado em Sistemas de Informação</h3>
+              <span class="entry__date">Conclusão em 2026</span>
+            </div>
+            <p class="entry__role">FHO | Uniararas</p>
+          </div>
+          <div class="entry">
+            <div class="entry__head">
+              <h3>Técnico em Eletromecânica</h3>
+              <span class="entry__date">2017</span>
+            </div>
+            <p class="entry__role">Escola SENAI de Araras</p>
+          </div>
+          <div class="entry">
+            <div class="entry__head">
+              <h3>Inglês</h3>
+            </div>
+            <p class="entry__role">Básico (leitura e escrita)</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Corpo -->
-    <div class="layout">
-      <!-- Coluna principal -->
-      <main class="main-col">
-        <section class="card summary" id="proposito">
-          <h3>Resumo Técnico</h3>
-          <p>Desenvolvedor Backend com foco no ecossistema Java e Spring Boot, com experiência no
-            desenvolvimento de APIs RESTful, modelagem de bancos de dados, conteinerização de aplicações com Docker e
-            implantação em ambientes de nuvem com Oracle e AWS. Atuo no desenvolvimento de soluções de ponta a ponta,
-            aplicando boas práticas de engenharia de software, como Clean Code, princípios SOLID e segurança, buscando
-            desenvolver aplicações bem estruturadas e alinhadas aos requisitos do negócio.</p>
-
-          <p>Também desenvolvo soluções de BI e aplicativos em Power Apps, automatizando processos e transformando dados
-            operacionais em informação para a tomada de decisão.</p>
-
-          <p>Minha experiência na Nestlé complementa minha formação técnica com vivência prática em operações de
-            Logística,
-            atuando nos módulos MM/WM do SAP ERP. Essa bagagem me dá domínio de regras de negócio complexas da área e a
-            capacidade de traduzir necessidades operacionais reais em soluções de software.</p>
-        </section>
-
-        <section class="card" id="experiencia">
-          <h3>Experiência</h3>
-          <div class="list timeline">
-            <div class="item">
-              <h4>Nestlé — Assistente de Depósito Pl</h4>
-              <ul>
-                <li>Desenvolvimento de soluções de Business Intelligence com automação para extração de
-                  relatórios, tratamento de dados e otimização de análises operacionais, reduzindo processos
-                  manuais e ampliando a disponibilidade de informação para tomada de decisão.</li>
-                <li>Atuação em processos logísticos ponta a ponta (recebimento, abastecimento de linhas de
-                  produção, gestão de estoque, logística reversa e planejamento de transporte) com domínio do
-                  módulo SAP ERP (WM).</li>
-                <li>Gestão de saída de mercadorias, criação de remessas, ordens de picking, emissão de NF-e/CT-e
-                  integradas ao faturamento e gerenciamento de pátio.</li>
-                <li>Capacitação de novos integrantes da equipe no uso do sistema SAP, com suporte
-                  técnico operacional e padronização de processos.</li>
-              </ul>
-              <div class="meta"><span>Araras/SP</span><span>2025</span><span>Operação + Transformação Digital</span>
-              </div>
-            </div>
-            <div class="item">
-              <h4>Nestlé — Assistente de Depósito Jr</h4>
-              <div class="meta"><span>Araras/SP</span><span>2024</span><span>Operação + Transformação Digital</span>
-              </div>
-            </div>
-            <div class="item">
-              <h4>Nestlé — Estagiário</h4>
-              <p>Experiência como estagiário em Logística Física, com foco no desenvolvimento de projetos digitais, como
-                automações em Python, criação de dashboards interativos em Power BI e análise de dados para suporte a
-                tomada de decisão. Durante esse período, aprofundei meu conhecimento nos processos logísticos e nas
-                regras
-                de negócio da área, utilizando ferramentas analíticas para identificar melhorias operacionais. Também
-                adquiri experiência no uso do sistema SAP para controle e acompanhamento de processos logísticos.</p>
-              <div class="meta"><span>Araras/SP</span><span>2022</span><span>Operação + Transformação Digital</span>
-              </div>
-            </div>
+    <!-- Stack -->
+    <section class="section section--rule" id="stack" aria-labelledby="stack-titulo">
+      <div class="wrap">
+        <header class="section__head">
+          <h2 id="stack-titulo">Stack</h2>
+        </header>
+        <dl class="skills">
+          <div>
+            <dt>Back-end</dt>
+            <dd>Java, Spring Boot, Spring Security, JPA/Hibernate, APIs REST, JWT, Swagger, Clean Code e SOLID</dd>
           </div>
-        </section>
-
-        <section class="card" id="projetos">
-          <h3>Projetos & Resultados</h3>
-          <div class="list">
-
-            <div class="item">
-              <h4>GoLog — Roteirização de Veículos</h4>
-              <p>Projeto focado na resolução do problema de roteirização de veículos, buscando automatizar processos,
-                monitorar operações e apoiar a tomada de decisão na gestão logística voltada ao transporte no modal
-                rodoviário.
-                A solução combina algoritmos de otimização com tecnologias de IoT para definir rotas mais eficientes,
-                alocar os recursos adequados para cada operação e proporcionar maior visibilidade da cadeia logística
-                por
-                meio do monitoramento em tempo real.
-                O objetivo é transformar dados operacionais em informações estratégicas para o aumento da eficiência,
-                redução de custos e melhoria contínua dos processos logísticos.
-              </p>
-              <div class="carousel">
-                <div class="carousel-track">
-                  <img class="phone" src="img/golog1.jpg" alt="GoLog — roteirização de veículos">
-                  <img class="phone" src="img/golog2.jpg" alt="GoLog — monitoramento logístico">
-                  <img class="phone" src="img/gologdb.png" alt="GoLog — modelo do banco de dados">
-                  <img class="phone" src="img/arquiteturaGoLog.png" alt="GoLog — arquitetura da solução"> <img
-                    class="phone" src="img/telemetriaGoLog.png" alt="GoLog — telemetria dos veículos">
-                  <img class="phone" src="img/regrasGoLog.png" alt="GoLog — regras de negócio">
-                  <img class="phone" src="img/monitoramentoViagemGolog.png" alt="GoLog — monitoramento de viagem">
-                </div>
-                <button class="carousel-btn prev">‹</button>
-                <button class="carousel-btn next">›</button>
-              </div>
-              <div class="meta">
-                <span>Java</span>
-                <span>Spring Boot</span>
-                <span>PostgreSQL</span>
-                <span>Docker</span>
-                <span>Flutter</span>
-                <span>React</span>
-                <span>Postman</span>
-                <span>Git & GitHub</span>
-                <span>Oracle Cloud</span>
-              </div>
-            </div>
-
-            <div class="item">
-              <h4>BI de Comportamento de Veiculos na Fabrica</h4>
-              <p> Este painel atua como um hub central de inteligência logística na unidade Nestlé Araras, consolidando
-                dados sobre tempo de permanência de veículos,
-                cumprimento da agenda de coleta, comportamento na planta (chegada, carregamento e agendamento), além da
-                gestão de atendiento às janelas de coleta.
-                Utilizado como base para preenchimento das reuniões operacionais DOR, MOR e WOR, o BI fornece insights
-                estratégicos que apoiam decisões táticas e operacionais,
-                promovendo maior eficiência operacional.
-                Com visualizações dinâmicas e indicadores de performance, o painel permite identificar desvios, gargalos
-                e
-                oportunidades de melhoria contínua,
-                tornando-se uma ferramenta essencial para a gestão orientada por dados.
-
-                <a href="https://app.powerbi.com/groups/502f01cb-f1a7-45fa-b236-fc9e4a7dbef2/reports/f40d658b-ae3f-48df-9e82-9fc2f0e28908/ReportSection9f42f127e971da5c5284?experience=power-bi"
-                  target="_blank" class="project-link">🔗 Acesse o projeto completo aqui</a>
-              </p>
-              <div class="carousel">
-                <div class="carousel-track">
-                  <img src="img/Agendas1.png" alt="Painel de monitoramento">
-                  <img src="img/Agenda2.png" alt="Tempo de permanência por transportadora">
-                </div>
-                <button class="carousel-btn prev">‹</button>
-                <button class="carousel-btn next">›</button>
-              </div>
-              <div class="meta">
-                <span>Power BI</span>
-                <span>Avistare</span>
-                <span>Selenium</span>
-                <span>Galileu</span>
-              </div>
-            </div>
-
-            <div class="item">
-              <h4>BI de Monitoramento Operacional e Tempo de Permanência de Veículos</h4>
-              <p>
-                Monitoramento de veículos na unidade, abrangendo tanto a expedição quanto a recepção.
-                O sistema permite a visibilidade do tempo de permanência e dos custos com estadias dos veículos na
-                unidade.
-                Esse painel ANDON para a operação proporciona uma visão on time do tempo de permanência dos veículos na
-                planta,
-                contribuindo com uma melhor gestão das estadias e performance na operação logística.
-                <a href="https://app.powerbi.com/groups/502f01cb-f1a7-45fa-b236-fc9e4a7dbef2/reports/0f28c8a8-85b5-476c-8137-99bee927fc5f/ReportSection?experience=power-bi"
-                  target="_blank" class="project-link">🔗 Acesse o projeto completo aqui</a>
-              </p>
-              <div class="carousel">
-                <div class="carousel-track">
-                  <img src="img/apresentacao.jpg" alt="Painel de monitoramento">
-                  <img src="img/PainelOperacional.jpg" alt="Tempo de permanência por transportadora">
-                  <img src="img/TempoPermanencia.jpg" alt="Visão geral de desempenho logístico">
-                </div>
-                <button class="carousel-btn prev">‹</button>
-                <button class="carousel-btn next">›</button>
-              </div>
-              <div class="meta">
-                <span>Power BI</span>
-                <span>Avistare</span>
-                <span>Selenium</span>
-              </div>
-            </div>
-            <div class="item">
-              <h4>BI de Ocupação de Produto Terminado</h4>
-              <p>Junto a minha equipe, desenvolvemos um projeto alinhado aos princípios do Lean Warehouse, voltado a
-                redução de perdas operacionais e a
-                otimização do uso do espaço no armazém.
-                O projeto integra dados do SAP, que originalmente, não fornece essa visibilidade de forma clara.
-                Por meio de automações que coletam, tratam e analisam as informações, a aplicação analisa o estoque e
-                identifica posições mal aproveitadas,
-                calculando o percentual de perdas operacionais com base nas regras de negócio da companhia. A partir
-                dessa
-                análise, conseguimos ter a visibilidade de oportunidades de
-                reagrupamento inteligente de produtos, visando a otimização do layout de armazenagem.
-                Esse projeto contribui para a redução de custos com transporte e operações intermediárias, ao evitar
-                movimentações entre unidades logísticas, causadas por má utilização do espaço.
-                Ao utilizar de forma mais eficiente cada posição de armazenagem disponível, conseguimos manter maior
-                volume de produtos estratégicos na unidade, reduzindo transferências,
-                otimizando o fluxo logístico e aumentando a disponibilidade de itens para venda direta.
-                <a href="https://app.powerbi.com/groups/502f01cb-f1a7-45fa-b236-fc9e4a7dbef2/reports/9aa9da83-2473-48eb-96f6-6cbbd3e5fca0/d5d067820e6be488ee5c?experience=power-bi"
-                  target="_blank" class="project-link">🔗 Acesse o projeto completo aqui</a>
-              </p>
-              <div class="carousel">
-                <div class="carousel-track">
-                  <img src="img/Ocupacao1.jpg" alt="Painel de monitoramento">
-                  <img src="img/Ocupacao2.jpg" alt="Tempo de permanência por transportadora">
-                  <img src="img/Ocupacao3.jpg" alt="Visão geral de desempenho logístico">
-                </div>
-                <button class="carousel-btn prev">‹</button>
-                <button class="carousel-btn next">›</button>
-              </div>
-              <div class="meta"><span>SAP</span><span>Power BI</span><span>VBA</span></div>
-            </div>
-
-            <div class="item">
-              <h4>BI de Análise de Custo com Estadia de Veiculos</h4>
-              <p>Este BI interativo apresenta uma análise detalhada dos custos de estadia de veículos na unidade Nestlé
-                de
-                Araras, com foco na identificação de gargalos operacionais
-                e oportunidades de otimização logística. Através da integração de dados por fornecedor, transportadora,
-                tipo de material, tipo de armazenagem e dia da semana, o BI oferece
-                uma visão estratégica para tomada de decisão, redução de custos e melhoria da eficiência operacional.
-                Com visualizações dinâmicas e indicadores de impacto financeiro, o painel permite identificar os
-                principais motivos de atraso, estimar o custo potencial por categoria
-                e propor ações corretivas baseadas em dados reais.
-                <a href="https://app.powerbi.com/groups/502f01cb-f1a7-45fa-b236-fc9e4a7dbef2/reports/b75eb98f-1768-4836-8441-09c2a92d205f/fc4730e0fe304202fe73?experience=power-bi"
-                  target="_blank" class="project-link">🔗 Acesse o projeto completo aqui</a>
-              </p>
-              <div class="carousel">
-                <div class="carousel-track">
-                  <img src="img/Estadia1.png" alt="Painel de monitoramento">
-                  <img src="img/Estadia2.png" alt="Tempo de permanência por transportadora">
-                </div>
-                <button class="carousel-btn prev">‹</button>
-                <button class="carousel-btn next">›</button>
-              </div>
-              <div class="meta"><span>Power BI</span><span>VBA</span><span>SAP</span></div>
-            </div>
-            <div class="item">
-              <h4>Aplicativo Multiplataforma para Monitoramento de Consumo de Combustível e Emissão de CO2</h4>
-              <p>
-                Aplicativo mobile, desenvolvido em Flutter com o objetivo de promover práticas de direção sustentável,
-                ajudando motoristas a reduzirem o consumo de combustível
-                e as emissões de carbono.
-              </p>
-              <p><strong>Funcionalidades:</strong></p>
-              <ul>
-                <li>Monitoramento em tempo real de dados do veículo (velocidade, RPM, posição do acelerador, distância
-                  percorrida) via protocolo OBD-II.</li>
-                <li>Pontuação e classificação do desempenho do motorista com base em métricas ecológicas.</li>
-                <li>Armazenamento local dos dados de condução para análise posterior usando SQLite.</li>
-                <li>Geração de relatórios com indicadores de desempenho e hábitos de condução para acompanhamento e
-                  melhoria contínua.</li>
-              </ul>
-              <a href="https://github.com/lgs8Lucas/ecoDrive" target="_blank" class="project-link">🔗 Acesse o projeto
-                completo aqui</a>
-
-              <div class="carousel">
-                <div class="carousel-track">
-                  <img class="phone" src="img/app1.jpeg" alt="Tela do aplicativo ecoDrive">
-                  <img class="phone" src="img/app2.jpg" alt="Tela do aplicativo ecoDrive">
-                  <img class="phone" src="img/app3.jpg" alt="Tela do aplicativo ecoDrive">
-                  <img class="phone" src="img/app4.jpg" alt="Tela do aplicativo ecoDrive">
-                  <img class="phone" src="img/app6.jpg" alt="Tela do aplicativo ecoDrive">
-                  <img class="phone" src="img/app5.jpg" alt="Tela do aplicativo ecoDrive">
-                  <img class="phone" src="img/app7.jpg" alt="Tela do aplicativo ecoDrive">
-                  <img class="phone" src="img/app8.jpg" alt="Tela do aplicativo ecoDrive">
-                  <img class="phone" src="img/app9.jpg" alt="Tela do aplicativo ecoDrive">
-                </div>
-                <button class="carousel-btn prev">‹</button>
-                <button class="carousel-btn next">›</button>
-              </div>
-
-              <div class="meta">
-                <span>Flutter/Dart</span>
-                <span>SQL</span>
-                <span>OBD-II</span>
-              </div>
-            </div>
+          <div>
+            <dt>Banco de dados</dt>
+            <dd>PostgreSQL, SQL, modelagem relacional</dd>
           </div>
-        </section>
-      </main>
+          <div>
+            <dt>Front-end e mobile</dt>
+            <dd>React, Flutter e Dart</dd>
+          </div>
+          <div>
+            <dt>DevOps e cloud</dt>
+            <dd>Docker, Docker Compose, NGINX, Linux, Git/GitHub, Oracle Cloud, AWS (em preparação para o Cloud
+              Practitioner)</dd>
+          </div>
+          <div>
+            <dt>ERP, dados e automação</dt>
+            <dd>SAP MM e WM, Power BI, Power Apps, Python, Selenium, VBA</dd>
+          </div>
+          <div>
+            <dt>IA no desenvolvimento</dt>
+            <dd>Claude Code como apoio a desenvolvimento, documentação e pesquisa</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
 
-      <!-- Coluna lateral -->
-      <aside class="side-col">
-        <section class="card" id="formacao">
-          <h3>Formação</h3>
-          <div class="list">
-            <div class="item">
-              <h4>Sistemas de Informação - 6º período - Conslusão 2026</h4>
-              <p>FHO | Fundação Hermínio Ometto (Uniararas)</p>
-              <div class="meta"><span>Graduação em andamento</span><span>Foco: Dev • Dados</span></div>
-            </div>
-            <div class="item">
-              <h4>Formação Tecnica em Eletromecânica - Conslusão 2017</h4>
-              <p>SENAI de SP</p>
-              <div class="meta"><span>Concluido</span><span>Foco: Industria 4.0</span></div>
-            </div>
-          </div>
-        </section>
+    <!-- Contato -->
+    <section class="contact" id="contato" aria-labelledby="contato-titulo">
+      <div class="wrap">
+        <h2 id="contato-titulo">Vamos conversar?</h2>
+        <p>Estou em busca da minha primeira vaga como desenvolvedor. O jeito mais rápido de falar comigo é por e-mail.
+        </p>
+        <a class="contact__mail" href="mailto:jonathanmatheusalves@gmail.com">jonathanmatheusalves@gmail.com</a>
+        <ul class="contact__links" role="list">
+          <li><a href="tel:+5519983282551"><svg class="ico" aria-hidden="true">
+                <use href="#i-phone" />
+              </svg>(19) 98328-2551</a></li>
+          <li><a href="https://www.linkedin.com/in/jonathan-alves-408283183/" target="_blank" rel="noopener"><svg
+                class="ico" aria-hidden="true">
+                <use href="#i-linkedin" />
+              </svg>LinkedIn</a></li>
+          <li><a href="https://github.com/jonathanAlves2000" target="_blank" rel="noopener"><svg class="ico"
+                aria-hidden="true">
+                <use href="#i-github" />
+              </svg>GitHub</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
 
-        <section class="card" id="skills">
-          <h3>Competências Técnicas</h3>
-          <div class="chips" style="margin-bottom:10px">
-            <span class="chip">SAP(WM/MM)</span>
-            <span class="chip">Java(Spring Boot)</span>
-            <span class="chip">SQL</span>
-            <span class="chip">Cloud(AWS & Oracle)</span>
-            <span class="chip">Docker</span>
-            <span class="chip">Power BI (DAX)</span>
-            <span class="chip">Selenium</span>
-            <span class="chip">Excel</span>
-            <span class="chip">PowerApps</span>
-            <span class="chip">SAP</span>
-            <span class="chip">Git / GitHub</span>
-            <span class="chip">Logica de Programação</span>
-            <span class="chip">POO</span>
-            <span class="chip">Estrutura de Dados</span>
-            <span class="chip">Designer Patterns</span>
-            <span class="chip">Linux</span>
-            <span class="chip">Flutter</span>
-          </div>
-          <div class="skills-grid">
-            <div class="skill">
-              <div style="display:flex;justify-content:space-between"><strong>SAP(WM/MM)</strong><span
-                  class="muted">intermediário</span></div>
-              <div class="bar"><i style="--w:75%"></i></div>
-            </div>
-            <div class="skill">
-              <div style="display:flex;justify-content:space-between"><strong>Java</strong><span
-                  class="muted">intermediário</span></div>
-              <div class="bar"><i style="--w:75%"></i></div>
-            </div>
-            <div class="skill">
-              <div style="display:flex;justify-content:space-between"><strong>SQL</strong><span
-                  class="muted">intermediário</span></div>
-              <div class="bar"><i style="--w:75%"></i></div>
-            </div>
-            <div class="skill">
-              <div style="display:flex;justify-content:space-between"><strong>Cloud</strong><span
-                  class="muted">Basico</span></div>
-              <div class="bar"><i style="--w:75%"></i></div>
-            </div>
-            <div class="skill">
-              <div style="display:flex;justify-content:space-between"><strong>Power BI</strong><span
-                  class="muted">intermediário</span></div>
-              <div class="bar"><i style="--w:75%"></i></div>
-            </div>
-            <div class="skill">
-              <div style="display:flex;justify-content:space-between"><strong>SQL</strong><span
-                  class="muted">intermediário+</span></div>
-              <div class="bar"><i style="--w:75%"></i></div>
-            </div>
-            <div class="skill">
-              <div style="display:flex;justify-content:space-between"><strong>Selenium</strong><span
-                  class="muted">intermediário</span></div>
-              <div class="bar"><i style="--w:75%"></i></div>
-            </div>
-            <div class="skill">
-              <div style="display:flex;justify-content:space-between"><strong>Power Apps</strong><span
-                  class="muted">intermediário</span></div>
-              <div class="bar"><i style="--w:75%"></i></div>
-            </div>
-          </div>
-        </section>
-
-        <section class="card" id="stack">
-          <h3>Soft Skills</h3>
-          <div class="chips">
-            <span class="chip">Trabalho em equipe</span>
-            <span class="chip">Dedicado em entregar resultados</span>
-            <span class="chip">Analitico</span>
-            <span class="chip">Facilidade de adaptação a novas tecnologias e stacks</span>
-            <span class="chip">Boa comunicação e relacionamento</span>
-          </div>
-        </section>
-
-        <section class="card" id="contato">
-          <h3>Contato</h3>
-          <div class="contact">
-            <a href="mailto:jonathanmatheusalves@gmail.com">
-              <small>E-mail</small>
-              <span>jonathanmatheusalves@gmail.com</span>
-            </a>
-            <a href="https://www.linkedin.com/in/jonathan-alves-408283183/" target="_blank">
-              <small>LinkedIn</small>
-              <span>Acesse meu perfil ↗</span>
-            </a>
-            <a href="https://github.com/jonathanAlves2000" target="_blank">
-              <small>GitHub</small>
-              <span>Acesse meu perfil ↗</span>
-            </a>
-            <a href="tel:+5519983282551">
-              <small>Telefone</small>
-              <span>(19) 983282551</span>
-            </a>
-          </div>
-        </section>
-      </aside>
-    </div>
-  </div>
+  <footer class="footer">
+    <div class="wrap">Jonathan Matheus Pinheiro Alves · Araras/SP</div>
+  </footer>
 
   <script>
-    // Carrossel com rolagem nativa: as setas avançam uma "tela" e voltam ao início no fim
-    document.querySelectorAll('.carousel').forEach(carousel => {
-      const track = carousel.querySelector('.carousel-track');
+    // Galeria: miniaturas trocam a imagem principal
+    document.querySelectorAll('[data-gallery]').forEach(gallery => {
+      const main = gallery.querySelector('.gallery__main');
+      const open = gallery.querySelector('.gallery__open');
+      const caption = gallery.querySelector('.gallery__caption');
+      const buttons = gallery.querySelectorAll('.gallery__thumbs button');
 
-      function go(direction) {
-        const max = track.scrollWidth - track.clientWidth;
-        const atEnd = track.scrollLeft >= max - 2;
-        const atStart = track.scrollLeft <= 2;
+      buttons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          if (btn.getAttribute('aria-pressed') === 'true') return;
+          buttons.forEach(b => b.setAttribute('aria-pressed', 'false'));
+          btn.setAttribute('aria-pressed', 'true');
 
-        if (direction > 0 && atEnd) {
-          track.scrollTo({ left: 0, behavior: 'smooth' });
-        } else if (direction < 0 && atStart) {
-          track.scrollTo({ left: max, behavior: 'smooth' });
-        } else {
-          track.scrollBy({ left: direction * track.clientWidth, behavior: 'smooth' });
-        }
-      }
+          const next = new Image();
+          next.src = btn.dataset.src;
+          main.classList.add('is-swapping');
+          const swap = () => {
+            main.src = btn.dataset.src;
+            main.width = btn.dataset.w;
+            main.height = btn.dataset.h;
+            main.alt = btn.querySelector('img').alt;
+            open.href = btn.dataset.src;
+            caption.textContent = btn.dataset.caption;
+            requestAnimationFrame(() => main.classList.remove('is-swapping'));
+          };
+          next.decode ? next.decode().then(swap, swap) : (next.onload = swap);
+        });
+      });
+    });
 
-      carousel.querySelector('.next').addEventListener('click', () => go(1));
-      carousel.querySelector('.prev').addEventListener('click', () => go(-1));
+    // Carrosséis dos painéis de BI: rolagem nativa com setas e contador
+    document.querySelectorAll('[data-carousel]').forEach(carousel => {
+      const track = carousel.querySelector('.carousel__track');
+      const slides = track.children;
+      const count = carousel.querySelector('.carousel__count b');
+      const [prev, next] = carousel.querySelectorAll('.carousel__btn');
+      const index = () => Math.round(track.scrollLeft / track.clientWidth);
+
+      const update = () => {
+        const i = index();
+        count.textContent = i + 1;
+        prev.disabled = i <= 0;
+        next.disabled = i >= slides.length - 1;
+      };
+
+      carousel.querySelectorAll('.carousel__btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const i = Math.min(slides.length - 1, Math.max(0, index() + Number(btn.dataset.dir)));
+          track.scrollTo({ left: i * track.clientWidth, behavior: 'smooth' });
+        });
+      });
+      track.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
+      window.addEventListener('resize', update);
+      update();
     });
   </script>
 </body>
