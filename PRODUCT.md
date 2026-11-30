@@ -39,7 +39,7 @@ A backend developer who already knows logistics business rules from inside: sinc
 - BI screenshots: `img/bi/` (Agendas1, Agenda2, apresentacao, PainelOperacional, TempoPermanencia, Ocupacao1–3, Estadia1–2); Power BI links (internal, require Nestlé login).
 - Gulositos screenshots: `img/gulositos/`, numbered 1–4 in presentation order (login, home, custo de produção, Swagger); the dashboard shows demonstration data.
 - Absent: GoLog/Gulositos repository or demo links. Do not fabricate them.
-- Contacts: email, phone (19) 98328-2551, LinkedIn https://www.linkedin.com/in/jonathan-alves-408283183/, GitHub https://github.com/jonathanAlves2000.
+- Contacts: email, phone (19) 98328-2551, LinkedIn https://www.linkedin.com/in/jonathan-alves-408283183/, GitHub https://github.com/jonathanalves-dev.
 
 ## Product Principles
 
