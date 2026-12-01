@@ -126,12 +126,14 @@
           <div class="project__body">
             <h3 id="golog-titulo">GoLog</h3>
             <p class="project__meta"><span>TCC em equipe</span><span>API REST e back-end</span></p>
-            <p class="project__lede">Plataforma de logística e monitoramento: planeja rotas otimizadas para a frota,
-              acompanha cada viagem e compara o planejado com o executado.</p>
+            <p class="project__lede">Plataforma de logística e monitoramento: realiza o planejamento logístico com rotas
+              otimizadas para a frota, acompanha cada viagem e compara o planejado com o executado.</p>
             <ul class="project__points">
-              <li>API REST que gerencia frota, veículos, cargas, remessas e paradas, com autenticação e documentação,
+              <li>API REST que cria transporte, gerencia frota, veículos, cargas, remessas e paradas, com autenticação e
+                documentação,
                 publicada em servidor Linux na Oracle Cloud com Docker Compose.</li>
-              <li>Integração com a Google Route Optimization API para gerar rotas com vários veículos e cargas,
+              <li>Integração com a Google Route Optimization API para gerar transportes com rotas, vários veículos e
+                cargas,
                 respeitando peso, volume, janelas de entrega, escala de trabalho e tipo de carga.</li>
               <li>Cálculo de custo e do SLA de cada entrega, com chegada detectada automaticamente.</li>
             </ul>
@@ -220,12 +222,13 @@
           <div class="project__body">
             <h3 id="gulositos-titulo">Gulositos</h3>
             <p class="project__meta"><span>Projeto individual</span><span>API, banco e deploy</span></p>
-            <p class="project__lede">ERP web de gestão comercial para uma doceria: do cadastro de insumos ao preço de
-              venda, com o estoque baixando a cada venda.</p>
+            <p class="project__lede">Sistema web de gestão comercial para uma doceria: do cadastro de insumos, custos ao
+              preço
+              de produção e venda, com gestão de estoque.</p>
             <ul class="project__points">
               <li>API REST com cadastro de produtos, insumos, fornecedores, clientes, estoque e vendas.</li>
               <li>Banco relacional modelado do zero, publicado com Docker Compose e NGINX e integrado a um front-end
-                em React.</li>
+                em React e hospedado na AWS.</li>
             </ul>
             <ul class="stack" aria-label="Tecnologias do Gulositos">
               <li>Java</li>
@@ -289,7 +292,6 @@
                 <span>Baixa automática do estoque, lote a lote.</span>
               </li>
             </ol>
-            <p class="rules__note">Controle de estoque por lote: a venda é bloqueada quando não há saldo suficiente.</p>
           </div>
         </article>
 
@@ -344,8 +346,7 @@
       <div class="wrap">
         <header class="section__head">
           <h2 id="bi-titulo">BI e automação na Nestlé</h2>
-          <p>Painéis em Power BI e automações em Python, Selenium e VBA que uso no dia a dia da operação logística em
-            Araras. Os relatórios são internos; aqui estão as telas.</p>
+          <p>Painéis em Power BI e automações em Python, Selenium.</p>
         </header>
         <ul class="bi" role="list">
           <li>
@@ -379,8 +380,8 @@
               </div>
             </div>
             <h3>Tempo de permanência de veículos</h3>
-            <p>Painel ANDON com o tempo e o custo de estadia de cada veículo na expedição e no recebimento.</p>
-            <p class="bi__tools">Power BI · Selenium</p>
+            <p>Painel ANDON com o tempo, status e o custo de estadia de cada veículo na expedição e no recebimento.</p>
+            <p class="bi__tools">Power BI · Python Selenium · SAP</p>
           </li>
           <li>
             <div class="carousel" data-carousel role="region" aria-roledescription="carrossel"
@@ -409,8 +410,8 @@
               </div>
             </div>
             <h3>Comportamento de veículos na fábrica</h3>
-            <p>Chegada, carregamento e cumprimento das janelas de coleta, usado nas reuniões DOR, MOR e WOR.</p>
-            <p class="bi__tools">Power BI · Selenium</p>
+            <p>Chegada, carregamento e cumprimento das janelas de coleta para analise estrátegica da operação.</p>
+            <p class="bi__tools">Power BI · Python Selenium · SAP</p>
           </li>
           <li>
             <div class="carousel" data-carousel role="region" aria-roledescription="carrossel"
@@ -442,8 +443,9 @@
               </div>
             </div>
             <h3>Ocupação de produto terminado</h3>
-            <p>Dados do SAP tratados para achar posições mal aproveitadas no armazém e reagrupar produtos.</p>
-            <p class="bi__tools">SAP · Power BI · VBA</p>
+            <p>Dados do SAP tratados para identificar posições mal aproveitadas no armazém para reagrupar produtos e
+              otmizar o layout de armazenagem.</p>
+            <p class="bi__tools">Power BI · Python Selenium · SAP</p>
           </li>
           <li>
             <div class="carousel" data-carousel role="region" aria-roledescription="carrossel"
@@ -471,8 +473,9 @@
               </div>
             </div>
             <h3>Custo com estadia de veículos</h3>
-            <p>Custo por fornecedor, transportadora, material e dia da semana, com os principais motivos de atraso.</p>
-            <p class="bi__tools">SAP · Power BI · VBA</p>
+            <p>Custo por fornecedor, transportadora, material e dia da semana, com os principais motivos de custo para
+              analise operacional e tomada de decição estratégia.</p>
+            <p class="bi__tools">SAP · Power BI</p>
           </li>
         </ul>
       </div>
@@ -490,11 +493,14 @@
             </div>
             <p class="entry__role">Assistente de Depósito Pleno, processos logísticos · Araras/SP</p>
             <ul>
-              <li>Desenvolvo BI em Power BI, aplicativos em Power Apps e automações em Python, Selenium e VBA, reduzindo
-                processos manuais e apoiando decisões de armazenagem e de permanência de veículos.</li>
+              <li>Desenvolvo BI, aplicativos em Power Apps e automações em Python, Selenium e VBA, reduzindo
+                processos manuais, melhorando os controles internos e apoiando decisões operacionais baseadas em dados..
+              </li>
               <li>Opero processos no SAP ERP (WM/MM): recebimento, abastecimento de linhas, estoque, logística reversa,
-                expedição, faturamento e gestão de pátio.</li>
-              <li>Treino novos integrantes no SAP.</li>
+                expedição, faturamento, gestão de pátio e transporte.</li>
+              <li>Treino novos integrantes no sistema SAP(WM/MM), abrangendo processos operacionais e
+                procedimentos logísticos, garantindo a correta execução das atividades e a padronização dos processos.
+              </li>
             </ul>
           </div>
         </div>
