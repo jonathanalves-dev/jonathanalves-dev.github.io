@@ -1,2 +1,10 @@
 *.md
 !README.md
+.agent/
+.agents/
+.claude/
+.gemini/
+.impeccable/
+skills-lock.json
+*.md
+!README.md
