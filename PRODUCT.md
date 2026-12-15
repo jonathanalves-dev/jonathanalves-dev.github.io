@@ -8,7 +8,7 @@ web
 
 ## Stack
 
-Static HTML/CSS with a small inline script (existing: `onePage.html`, `css/style.css`). No build step.
+Static HTML/CSS with a small inline script (existing: `index.html`, `css/style.css`). No build step.
 
 ## Users
 

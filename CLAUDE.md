@@ -9,16 +9,16 @@ Portfólio pessoal de uma página do Jonathan Alves (desenvolvedor backend Java/
 
 ## Estrutura
 
-- `onePage.html`: a página inteira (HTML estático + um `<script>` inline no fim com a galeria do GoLog e os carrosséis de BI).
+- `index.html`: a página inteira (HTML estático + um `<script>` inline no fim com a galeria do GoLog e os carrosséis de BI).
 - `css/style.css`: todos os estilos, divididos por comentários de seção (`/* Apresentação */`, `/* Projetos */`, `/* BI */`...). Breakpoints em 900px e 680px no fim do arquivo.
 - `assets/fonts/`: Geist auto-hospedada (woff2).
 - `img/`: uma pasta por projeto (`golog/`, `gulositos/`, `ecodrive/`, `bi/`). Os arquivos numerados (`1_...`, `2_...`) seguem a ordem de apresentação escolhida pelo usuário; não renumere.
 
-Não há build, dependências nem testes. Abra `onePage.html` direto no navegador.
+Não há build, dependências nem testes. Abra `index.html` direto no navegador.
 
 ## Convenções
 
-- **Cache do CSS:** a página carrega `css/style.css?v=N`. Sempre que alterar o CSS, incremente `N` em `onePage.html`, senão o navegador mostra a versão antiga.
+- **Cache do CSS:** a página carrega `css/style.css?v=N`. Sempre que alterar o CSS, incremente `N` em `index.html`, senão o navegador mostra a versão antiga.
 - **Idioma:** todo o texto da página é em português do Brasil, com acentuação correta. Mensagens de commit também em português (ex.: "Atualiza textos dos projetos").
 - **Conteúdo real apenas:** não invente métricas, links de repositório/demo, níveis ou datas. Se faltar informação, pergunte.
 - **Galeria do GoLog:** cada miniatura é um `<button>` com `data-src`, `data-w`, `data-h` e `data-caption`; ao adicionar imagem, preencha todos e mantenha o `aria-label` numerado.
@@ -30,8 +30,8 @@ Não há build, dependências nem testes. Abra `onePage.html` direto no navegado
 Depois de mudanças de layout, tire prints em desktop e celular com o Chrome headless e confira:
 
 ```bash
-google-chrome --headless --disable-gpu --hide-scrollbars --window-size=1280,900 --screenshot=/caminho/desktop.png "file://$PWD/onePage.html"
-google-chrome --headless --disable-gpu --hide-scrollbars --window-size=390,900 --screenshot=/caminho/mobile.png "file://$PWD/onePage.html"
+google-chrome --headless --disable-gpu --hide-scrollbars --window-size=1280,900 --screenshot=/caminho/desktop.png "file://$PWD/index.html"
+google-chrome --headless --disable-gpu --hide-scrollbars --window-size=390,900 --screenshot=/caminho/mobile.png "file://$PWD/index.html"
 ```
 
 Salve os prints fora do repositório (pasta temporária).

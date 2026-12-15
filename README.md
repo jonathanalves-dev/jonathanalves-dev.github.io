@@ -16,17 +16,17 @@ HTML e CSS puros, com um pequeno script inline para as galerias, os carrosséis 
 
 ## Como abrir
 
-Abra o `onePage.html` direto no navegador. Para servir localmente:
+Abra o `index.html` direto no navegador. Para servir localmente:
 
 ```bash
 python3 -m http.server 8000
-# acesse http://localhost:8000/onePage.html
+# acesse http://localhost:8000/index.html
 ```
 
 ## Estrutura
 
 ```
-onePage.html      página completa
+index.html        página completa
 css/style.css     estilos
 assets/fonts/     fonte Geist (woff2)
 img/              imagens, uma pasta por projeto
