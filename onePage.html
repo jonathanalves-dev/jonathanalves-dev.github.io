@@ -4,11 +4,11 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Jonathan Alves | Desenvolvedor de Software</title>
+  <title>Jonathan Alves | Desenvolvedor Júnior Full Cycle</title>
   <meta name="description"
-    content="Portfólio de Jonathan Alves, desenvolvedor backend Java e Spring Boot. Projetos GoLog, Gulositos e EcoDrive." />
+    content="Portfólio de Jonathan Alves, desenvolvedor júnior full cycle com Java, Spring Boot e React. Projetos GoLog, Gulositos e EcoDrive." />
   <link rel="preload" href="assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="css/style.css?v=2" />
+  <link rel="stylesheet" href="css/style.css?v=30" />
 </head>
 
 <body>
@@ -56,6 +56,7 @@
       <a class="topbar__name" href="#inicio">Jonathan Alves</a>
       <nav aria-label="Seções">
         <a href="#projetos">Projetos</a>
+        <a href="#bi">BI</a>
         <a href="#experiencia">Experiência</a>
         <a href="#stack">Stack</a>
         <a href="#contato">Contato</a>
@@ -68,12 +69,13 @@
     <section class="hero wrap">
       <div class="hero__text">
         <h1>Jonathan Alves</h1>
-        <p class="hero__role">Desenvolvedor de software · Java, Spring Boot, SQL e Cloud</p>
-        <p class="hero__pitch">Desenvolvo aplicações utilizando Java, Spring Boot, APIs REST, PostgreSQL e Docker, com
-          publicação em nuvem e front-end em React. Desde 2022, atuo na Nestlé com SAP ERP e BI, acumulando experiência
-          prática em processos logísticos, Supply Chain e regras de negócio. Essa vivência me permite compreender
-          necessidades operacionais, levantar requisitos e transformar desafios reais do negócio em soluções de
-          software.</p>
+        <p class="hero__role">Desenvolvedor Júnior Full Cycle · Java, Spring Boot, SQL e Cloud</p>
+        <p class="hero__pitch">Desenvolvo aplicações com Java, Spring Boot, APIs REST, PostgreSQL e Docker, com deploy em
+          nuvem e desenvolvimento de interfaces em React.</p>
+        <p class="hero__pitch">Desde 2022, atuo na Nestlé com os módulos (WM/MM) do SAP ERP, automação de processos e BI,
+          acumulando experiência prática em logística, Supply Chain e regras de negócio. Essa vivência me permite
+          compreender as necessidades operacionais, levantar requisitos e transformar desafios reais em soluções de
+          software de ponta a ponta.</p>
         <div class="hero__actions">
           <a class="btn btn--primary" href="#projetos">Ver projetos
             <svg class="ico" aria-hidden="true">
@@ -94,12 +96,8 @@
         </div>
         <dl class="facts">
           <div>
-            <dt>Objetivo</dt>
-            <dd>Desenvolvedor Júnior na TOTVS</dd>
-          </div>
-          <div>
             <dt>Formação</dt>
-            <dd>Sistemas de Informação, conclusão em 2026</dd>
+            <dd>Sistemas de Informação</dd>
           </div>
           <div>
             <dt>Local</dt>
@@ -117,8 +115,8 @@
       <div class="wrap">
         <header class="section__head">
           <h2 id="projetos-titulo">Projetos</h2>
-          <p>Sistemas em que trabalhei do levantamento de requisitos, modelagem do banco, arquitetura ao deploy, sozinho
-            ou em equipe.</p>
+          <p>Sistemas em que trabalhei do levantamento de requisitos ao desenvolvimento e deploy, sozinho ou em
+            equipe.</p>
         </header>
 
         <!-- GoLog -->
@@ -129,13 +127,16 @@
             <p class="project__lede">Plataforma de logística e monitoramento: realiza o planejamento logístico com rotas
               otimizadas para a frota, acompanha cada viagem e compara o planejado com o executado.</p>
             <ul class="project__points">
-              <li>API REST que cria transporte, gerencia frota, veículos, cargas, remessas e paradas, com autenticação e
-                documentação,
-                publicada em servidor Linux na Oracle Cloud com Docker Compose.</li>
-              <li>Integração com a Google Route Optimization API para gerar transportes com rotas, vários veículos e
-                cargas,
-                respeitando peso, volume, janelas de entrega, escala de trabalho e tipo de carga.</li>
-              <li>Cálculo de custo e do SLA de cada entrega, com chegada detectada automaticamente.</li>
+              <li>Desenvolvi, em equipe, a plataforma que permite a uma transportadora cadastrar frota, cargas e entregas
+                e planejar as rotas, integrada a um portal web e ao aplicativo do motorista.</li>
+              <li>Automatizei o planejamento de rotas com vários veículos e cargas, respeitando peso, volume, horários de
+                entrega, escala de trabalho e tipo de carga. O sistema identifica as entregas que não cabem na rota e
+                informa o motivo.</li>
+              <li>Criei o acompanhamento de custo, tempo e cumprimento de horários (SLA) de cada entrega, com a chegada
+                registrada automaticamente, comparando o planejado com o executado.</li>
+              <li>Validei a solução em 5 cenários, do motofrete de 12&nbsp;kg ao caminhão refrigerado de 22&nbsp;t, sem alterar o
+                sistema. A distância executada ficou entre 7,1% abaixo e 14% acima da planejada, e o custo do caminhão
+                diferiu só 0,3% do estimado.</li>
             </ul>
             <ul class="stack" aria-label="Tecnologias do GoLog">
               <li>Java</li>
@@ -164,55 +165,64 @@
 
           <div class="gallery" data-gallery>
             <figure class="gallery__stage">
-              <a class="gallery__open" href="img/golog/1_telemetriaGoLog.png" target="_blank" rel="noopener"
-                aria-label="Abrir imagem em tamanho real">
-                <img class="gallery__main" src="img/golog/1_telemetriaGoLog.png" width="1863" height="934"
-                  alt="GoLog: telemetria da frota no mapa" />
+              <a class="gallery__open" href="img/golog/0_nota.png" target="_blank" rel="noopener" data-portrait
+                aria-label="Abrir imagem em tamanho real (abre em nova aba)">
+                <img class="gallery__main" src="img/golog/0_nota.png" width="824" height="1600"
+                  alt="GoLog: entrega final do TCC avaliada com nota 10 pela banca" />
+                <span class="gallery__zoom" aria-hidden="true"><svg class="ico">
+                    <use href="#i-arrow" />
+                  </svg>Ampliar</span>
               </a>
-              <figcaption class="gallery__caption">Telemetria: frota em rota no mapa, em tempo real.</figcaption>
+              <figcaption class="gallery__caption" aria-live="polite"><span class="gallery__index"><b>1</b> / 10</span><span
+                  class="gallery__text">Entrega final do TCC: avaliada com nota 10 pela banca.</span></figcaption>
             </figure>
-            <ul class="gallery__thumbs" role="list" style="--cols: 9">
-              <li><button type="button" aria-pressed="true" aria-label="Imagem 1: GoLog: telemetria da frota no mapa"
+            <ul class="gallery__thumbs" role="list" style="--cols: 5">
+              <li><button type="button" aria-pressed="true"
+                  aria-label="Imagem 1: GoLog: entrega final do TCC avaliada com nota 10 pela banca"
+                  data-src="img/golog/0_nota.png" data-w="824" data-h="1600"
+                  data-caption="Entrega final do TCC: avaliada com nota 10 pela banca.">
+                  <img src="img/golog/0_nota.png" alt="" loading="lazy" /></button></li>
+              <li><button type="button" aria-pressed="false" aria-label="Imagem 2: GoLog: telemetria da frota no mapa"
                   data-src="img/golog/1_telemetriaGoLog.png" data-w="1863" data-h="934"
                   data-caption="Telemetria: frota em rota no mapa, em tempo real.">
                   <img src="img/golog/1_telemetriaGoLog.png" alt="" loading="lazy" /></button></li>
               <li><button type="button" aria-pressed="false"
-                  aria-label="Imagem 2: GoLog: tela de otimizar e planejar rotas" data-src="img/golog/2_otimização.png"
+                  aria-label="Imagem 3: GoLog: tela de otimizar e planejar rotas" data-src="img/golog/2_otimização.png"
                   data-w="782" data-h="846"
                   data-caption="Otimização de rotas: perfil de custos, estratégia, remessas e escalas selecionadas.">
                   <img src="img/golog/2_otimização.png" alt="" loading="lazy" /></button></li>
               <li><button type="button" aria-pressed="false"
-                  aria-label="Imagem 3: GoLog: acompanhamento de uma viagem no mapa, com distância, tempo e custo estimado"
+                  aria-label="Imagem 4: GoLog: acompanhamento de uma viagem no mapa, com distância, tempo e custo estimado"
                   data-src="img/golog/3_monitoramentoViagemGolog.png" data-w="1278" data-h="844"
                   data-caption="Acompanhamento da viagem: rota no mapa, custo e tempo previstos.">
                   <img src="img/golog/3_monitoramentoViagemGolog.png" alt="" loading="lazy" /></button></li>
               <li><button type="button" aria-pressed="false"
-                  aria-label="Imagem 4: GoLog: tela de regras, custos e morfologia de rota"
+                  aria-label="Imagem 5: GoLog: tela de regras, custos e morfologia de rota"
                   data-src="img/golog/4_regrasGoLog.png" data-w="1854" data-h="937"
                   data-caption="Regras, custos e morfologia de rota configuráveis por empresa.">
                   <img src="img/golog/4_regrasGoLog.png" alt="" loading="lazy" /></button></li>
               <li><button type="button" aria-pressed="false"
-                  aria-label="Imagem 5: GoLog: escalas de trabalho e jornadas" data-src="img/golog/5_escalaTrabalho.png"
+                  aria-label="Imagem 6: GoLog: escalas de trabalho e jornadas" data-src="img/golog/5_escalaTrabalho.png"
                   data-w="1864" data-h="936"
                   data-caption="Escalas de trabalho e jornadas de motoristas, veículos e turnos.">
                   <img src="img/golog/5_escalaTrabalho.png" alt="" loading="lazy" /></button></li>
               <li><button type="button" aria-pressed="false"
-                  aria-label="Imagem 6: GoLog: documentação da API no Swagger" data-src="img/golog/6_swagger.png"
+                  aria-label="Imagem 7: GoLog: documentação da API no Swagger" data-src="img/golog/6_swagger.png"
                   data-w="1864" data-h="944"
                   data-caption="Documentação da API no Swagger: autenticação JWT e multi-tenant.">
                   <img src="img/golog/6_swagger.png" alt="" loading="lazy" /></button></li>
-              <li><button type="button" aria-pressed="false" aria-label="Imagem 7: GoLog: diagrama de arquitetura"
+              <li><button type="button" aria-pressed="false" aria-label="Imagem 8: GoLog: diagrama de arquitetura"
                   data-src="img/golog/7_arquiteturaGoLog.png" data-w="1635" data-h="1058"
                   data-caption="Arquitetura: API Spring Boot e PostgreSQL em Docker Compose na Oracle Cloud.">
                   <img src="img/golog/7_arquiteturaGoLog.png" alt="" loading="lazy" /></button></li>
-              <li><button type="button" aria-pressed="false" aria-label="Imagem 8: GoLog: modelo do banco de dados"
+              <li><button type="button" aria-pressed="false" aria-label="Imagem 9: GoLog: modelo do banco de dados"
                   data-src="img/golog/8_gologdb.png" data-w="1794" data-h="1149"
                   data-caption="Modelo relacional do banco de dados.">
                   <img src="img/golog/8_gologdb.png" alt="" loading="lazy" /></button></li>
               <li><button type="button" aria-pressed="false"
-                  aria-label="Imagem 9: Equipe do GoLog na apresentação do TCC" data-src="img/golog/9_golog.jpg"
-                  data-w="800" data-h="827" data-caption="Apresentação do TCC com a equipe.">
-                  <img src="img/golog/9_golog.jpg" alt="" loading="lazy" /></button></li>
+                  aria-label="Imagem 10: Equipe do GoLog na apresentação do TCC" data-src="img/golog/9_apresentação.png"
+                  data-w="1200" data-h="1600" data-caption="Apresentação do TCC com a equipe.">
+                  <img class="is-photo" src="img/golog/9_apresentação.png" alt="" loading="lazy" /></button></li>
             </ul>
           </div>
         </article>
@@ -222,13 +232,12 @@
           <div class="project__body">
             <h3 id="gulositos-titulo">Gulositos</h3>
             <p class="project__meta"><span>Projeto individual</span><span>API, banco e deploy</span></p>
-            <p class="project__lede">Sistema web de gestão comercial para uma doceria: do cadastro de insumos, custos ao
-              preço
-              de produção e venda, com gestão de estoque.</p>
+            <p class="project__lede">Sistema web de gestão comercial para uma doceria: do cadastro de insumos e custos até o
+              preço de produção e venda, com gestão de estoque.</p>
             <ul class="project__points">
               <li>API REST com cadastro de produtos, insumos, fornecedores, clientes, estoque e vendas.</li>
-              <li>Banco relacional modelado do zero, publicado com Docker Compose e NGINX e integrado a um front-end
-                em React e hospedado na AWS.</li>
+              <li>Banco relacional modelado do zero. A aplicação roda na AWS com Docker Compose e NGINX, integrada a um
+                front-end em React.</li>
             </ul>
             <ul class="stack" aria-label="Tecnologias do Gulositos">
               <li>Java</li>
@@ -237,19 +246,24 @@
               <li>React</li>
               <li>Docker</li>
               <li>NGINX</li>
+              <li>AWS</li>
             </ul>
           </div>
 
           <div class="gallery gallery--wide" data-gallery>
             <figure class="gallery__stage">
               <a class="gallery__open" href="img/gulositos/1_login.png" target="_blank" rel="noopener"
-                aria-label="Abrir imagem em tamanho real">
+                aria-label="Abrir imagem em tamanho real (abre em nova aba)">
                 <img class="gallery__main" src="img/gulositos/1_login.png" width="1864" height="944"
                   alt="Gulositos: tela de login" />
+                <span class="gallery__zoom" aria-hidden="true"><svg class="ico">
+                    <use href="#i-arrow" />
+                  </svg>Ampliar</span>
               </a>
-              <figcaption class="gallery__caption">Tela de login do sistema.</figcaption>
+              <figcaption class="gallery__caption" aria-live="polite"><span class="gallery__index"><b>1</b> / 6</span><span
+                  class="gallery__text">Tela de login do sistema.</span></figcaption>
             </figure>
-            <ul class="gallery__thumbs" role="list" style="--cols: 4">
+            <ul class="gallery__thumbs" role="list" style="--cols: 6">
               <li><button type="button" aria-pressed="true" aria-label="Imagem 1: Gulositos: tela de login"
                   data-src="img/gulositos/1_login.png" data-w="1864" data-h="944"
                   data-caption="Tela de login do sistema.">
@@ -265,10 +279,20 @@
                   data-caption="Custo de produção: insumos, mão de obra e custos variáveis de cada produto, com custo unitário.">
                   <img src="img/gulositos/3_custoProdução3.png" alt="" loading="lazy" /></button></li>
               <li><button type="button" aria-pressed="false"
-                  aria-label="Imagem 4: Gulositos: documentação da API no Swagger"
-                  data-src="img/gulositos/4_swagger.png" data-w="1864" data-h="936"
+                  aria-label="Imagem 4: Gulositos: gestão de estoque com validade, quantidade e custo de cada item"
+                  data-src="img/gulositos/4_estoque.png" data-w="1861" data-h="967"
+                  data-caption="Gestão de estoque: entradas por tipo, validade, quantidade e custo de cada item.">
+                  <img src="img/gulositos/4_estoque.png" alt="" loading="lazy" /></button></li>
+              <li><button type="button" aria-pressed="false"
+                  aria-label="Imagem 5: Gulositos: preço de venda com margem, lucro projetado e composição do preço"
+                  data-src="img/gulositos/5_preco_venda.png" data-w="1861" data-h="967"
+                  data-caption="Preço de venda: margem de lucro, lucro projetado e composição do preço de cada produto.">
+                  <img src="img/gulositos/5_preco_venda.png" alt="" loading="lazy" /></button></li>
+              <li><button type="button" aria-pressed="false"
+                  aria-label="Imagem 6: Gulositos: documentação da API no Swagger"
+                  data-src="img/gulositos/6_swagger.png" data-w="1864" data-h="936"
                   data-caption="Documentação da API no Swagger: autenticação por token e endpoints de custos.">
-                  <img src="img/gulositos/4_swagger.png" alt="" loading="lazy" /></button></li>
+                  <img src="img/gulositos/6_swagger.png" alt="" loading="lazy" /></button></li>
             </ul>
           </div>
 
@@ -346,7 +370,7 @@
       <div class="wrap">
         <header class="section__head">
           <h2 id="bi-titulo">BI e automação na Nestlé</h2>
-          <p>Painéis em Power BI e automações em Python, Selenium.</p>
+          <p>Painéis em Power BI, aplicativos em Power Apps e automações em Python e Power Automate.</p>
         </header>
         <ul class="bi" role="list">
           <li>
@@ -358,7 +382,7 @@
                     alt="Painel ANDON exibido na operação durante apresentação à equipe" loading="lazy" />
                 </figure>
                 <figure class="carousel__slide" aria-label="2 de 3">
-                  <img src="img/bi/PainelOperacional.jpg" width="1280" height="720"
+                  <img src="img/bi/PainelOperacional_borrado.jpg" width="1280" height="720"
                     alt="Painel da operação de recepção: veículos por área e pátio externo com tempo de permanência"
                     loading="lazy" />
                 </figure>
@@ -380,8 +404,9 @@
               </div>
             </div>
             <h3>Tempo de permanência de veículos</h3>
-            <p>Painel ANDON com o tempo, status e o custo de estadia de cada veículo na expedição e no recebimento.</p>
-            <p class="bi__tools">Power BI · Python Selenium · SAP</p>
+            <p>Painel ANDON (painel visual exibido na operação) com o tempo e o status de cada veículo na expedição e no
+              recebimento.</p>
+            <p class="bi__tools">Power BI · Python · Selenium · SAP</p>
           </li>
           <li>
             <div class="carousel" data-carousel role="region" aria-roledescription="carrossel"
@@ -410,8 +435,8 @@
               </div>
             </div>
             <h3>Comportamento de veículos na fábrica</h3>
-            <p>Chegada, carregamento e cumprimento das janelas de coleta para analise estrátegica da operação.</p>
-            <p class="bi__tools">Power BI · Python Selenium · SAP</p>
+            <p>Chegada, carregamento e cumprimento das janelas de coleta para análise estratégica da operação.</p>
+            <p class="bi__tools">Power BI · Python · Selenium · SAP</p>
           </li>
           <li>
             <div class="carousel" data-carousel role="region" aria-roledescription="carrossel"
@@ -444,20 +469,61 @@
             </div>
             <h3>Ocupação de produto terminado</h3>
             <p>Dados do SAP tratados para identificar posições mal aproveitadas no armazém para reagrupar produtos e
-              otmizar o layout de armazenagem.</p>
-            <p class="bi__tools">Power BI · Python Selenium · SAP</p>
+              otimizar o layout de armazenagem.</p>
+            <p class="bi__tools">Power BI · Python · Selenium · SAP</p>
           </li>
           <li>
             <div class="carousel" data-carousel role="region" aria-roledescription="carrossel"
-              aria-label="Telas: Custo com estadia de veículos">
+              aria-label="Telas: Hub de aplicativos operacionais">
+              <div class="carousel__track" tabindex="0">
+                <figure class="carousel__slide" aria-label="1 de 3">
+                  <img src="img/power_apps/1_hub.png" width="528" height="801"
+                    alt="Hub de aplicativos operacionais em Power Apps, com a lista de aplicativos disponíveis"
+                    loading="lazy" />
+                </figure>
+                <figure class="carousel__slide" aria-label="2 de 3">
+                  <img src="img/power_apps/2_app_ocorrencias.png" width="528" height="801"
+                    alt="Aplicativo de registro de ocorrências: código SAP, lote, quantidade, posições, tipo de ocorrência e fotos"
+                    loading="lazy" />
+                </figure>
+                <figure class="carousel__slide" aria-label="3 de 3">
+                  <img src="img/power_apps/3_email_borrado.png" width="1285" height="649"
+                    alt="E-mail enviado pelo aplicativo com a ocorrência de avaria e as fotos de evidência anexadas"
+                    loading="lazy" />
+                </figure>
+              </div>
+              <div class="carousel__bar">
+                <span class="carousel__count" aria-live="polite"><b>1</b> / 3</span>
+                <button type="button" class="carousel__btn" data-dir="-1" aria-label="Imagem anterior"><svg class="ico"
+                    aria-hidden="true">
+                    <use href="#i-prev" />
+                  </svg></button>
+                <button type="button" class="carousel__btn" data-dir="1" aria-label="Próxima imagem"><svg class="ico"
+                    aria-hidden="true">
+                    <use href="#i-next" />
+                  </svg></button>
+              </div>
+            </div>
+            <h3>Hub de aplicativos operacionais</h3>
+            <p>Hub em Power Apps que reúne os aplicativos da operação. Nele, o aplicativo de ocorrências de materiais
+              registra avarias, faltas e sobras e envia as evidências às áreas de logística e garantia da qualidade da
+              fábrica, para que possam atuar a tempo, manter o registro das ocorrências, entender a causa e projetar uma
+              solução.</p>
+            <p class="bi__tools">Power Apps</p>
+          </li>
+          <li>
+            <div class="carousel" data-carousel role="region" aria-roledescription="carrossel"
+              aria-label="Telas: Aprovação de compensa automatizada">
               <div class="carousel__track" tabindex="0">
                 <figure class="carousel__slide" aria-label="1 de 2">
-                  <img src="img/bi/Estadia1.png" width="1588" height="653"
-                    alt="Custo potencial de estadia e motivos de atraso" loading="lazy" />
+                  <img src="img/power_automate/1_fluxo_automate.png" width="613" height="843"
+                    alt="Fluxo no Power Automate: resposta do formulário, aprovação, atualização da planilha e envio de e-mail e mensagem no Teams conforme o resultado"
+                    loading="lazy" />
                 </figure>
                 <figure class="carousel__slide" aria-label="2 de 2">
-                  <img src="img/bi/Estadia2.png" width="1587" height="834"
-                    alt="Custo por tipo de armazenagem, material, fornecedor e transportador" loading="lazy" />
+                  <img src="img/power_automate/2_email_borrado.png" width="474" height="383"
+                    alt="E-mail automático avisando que a solicitação de compensa foi aprovada pelo supervisor"
+                    loading="lazy" />
                 </figure>
               </div>
               <div class="carousel__bar">
@@ -472,10 +538,11 @@
                   </svg></button>
               </div>
             </div>
-            <h3>Custo com estadia de veículos</h3>
-            <p>Custo por fornecedor, transportadora, material e dia da semana, com os principais motivos de custo para
-              analise operacional e tomada de decição estratégia.</p>
-            <p class="bi__tools">SAP · Power BI</p>
+            <h3>Aprovação de compensa automatizada</h3>
+            <p>Fluxo em Power Automate para aprovar solicitações de compensa: o pedido vai pelo Teams para o supervisor
+              escolhido e, quando ele responde, o resultado volta ao solicitante por e-mail e pelo Teams, com o registro
+              atualizado em planilha.</p>
+            <p class="bi__tools">Power Automate · Forms · Teams · Outlook · Excel</p>
           </li>
         </ul>
       </div>
@@ -493,19 +560,17 @@
             </div>
             <p class="entry__role">Assistente de Depósito Pleno, processos logísticos · Araras/SP</p>
             <ul>
-              <li>Desenvolvo BI, aplicativos em Power Apps e automações em Python, Selenium e VBA, reduzindo
-                processos manuais, melhorando os controles internos e apoiando decisões operacionais baseadas em dados..
-              </li>
+              <li>Desenvolvo BI, aplicativos em Power Apps e automações em Python, reduzindo processos manuais, melhorando
+                os controles internos e apoiando decisões operacionais baseadas em dados.</li>
               <li>Opero processos no SAP ERP (WM/MM): recebimento, abastecimento de linhas, estoque, logística reversa,
                 expedição, faturamento, gestão de pátio e transporte.</li>
-              <li>Treino novos integrantes no sistema SAP(WM/MM), abrangendo processos operacionais e
-                procedimentos logísticos, garantindo a correta execução das atividades e a padronização dos processos.
-              </li>
+              <li>Capacito colaboradores júnior no sistema SAP (WM/MM), abrangendo processos operacionais e procedimentos
+                logísticos, garantindo a correta execução das atividades e a padronização dos processos.</li>
             </ul>
           </div>
         </div>
         <div>
-          <h2>Formação</h2>
+          <h2 id="formacao-titulo">Formação</h2>
           <div class="entry">
             <div class="entry__head">
               <h3>Bacharelado em Sistemas de Informação</h3>
@@ -556,11 +621,15 @@
           </div>
           <div>
             <dt>ERP, dados e automação</dt>
-            <dd>SAP MM e WM, Power BI, Power Apps, Python, Selenium, VBA</dd>
+            <dd>SAP MM e WM, Python e Power Automate</dd>
+          </div>
+          <div>
+            <dt>Power Platform</dt>
+            <dd>Power BI, Power Apps e Power Automate</dd>
           </div>
           <div>
             <dt>IA no desenvolvimento</dt>
-            <dd>Claude Code como apoio a desenvolvimento, documentação e pesquisa</dd>
+            <dd>Claude Code e Copilot como apoio a desenvolvimento, documentação e pesquisa</dd>
           </div>
         </dl>
       </div>
@@ -599,7 +668,8 @@
     document.querySelectorAll('[data-gallery]').forEach(gallery => {
       const main = gallery.querySelector('.gallery__main');
       const open = gallery.querySelector('.gallery__open');
-      const caption = gallery.querySelector('.gallery__caption');
+      const caption = gallery.querySelector('.gallery__text');
+      const index = gallery.querySelector('.gallery__index b');
       const buttons = gallery.querySelectorAll('.gallery__thumbs button');
 
       buttons.forEach(btn => {
@@ -615,9 +685,11 @@
             main.src = btn.dataset.src;
             main.width = btn.dataset.w;
             main.height = btn.dataset.h;
-            main.alt = btn.querySelector('img').alt;
+            open.toggleAttribute('data-portrait', +btn.dataset.h > +btn.dataset.w);
+            main.alt = btn.getAttribute('aria-label').replace(/^Imagem \d+: /, '');
             open.href = btn.dataset.src;
             caption.textContent = btn.dataset.caption;
+            index.textContent = [...buttons].indexOf(btn) + 1;
             requestAnimationFrame(() => main.classList.remove('is-swapping'));
           };
           next.decode ? next.decode().then(swap, swap) : (next.onload = swap);
@@ -643,13 +715,30 @@
       carousel.querySelectorAll('.carousel__btn').forEach(btn => {
         btn.addEventListener('click', () => {
           const i = Math.min(slides.length - 1, Math.max(0, index() + Number(btn.dataset.dir)));
-          track.scrollTo({ left: i * track.clientWidth, behavior: 'smooth' });
+          track.scrollTo({ left: i * track.clientWidth, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
         });
       });
       track.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
       window.addEventListener('resize', update);
       update();
     });
+    // Navbar: destaca a seção visível
+    (() => {
+      const links = [...document.querySelectorAll('.topbar nav a')];
+      const sections = links.map(a => document.querySelector(a.getAttribute('href')));
+      let ticking = false;
+      const update = () => {
+        ticking = false;
+        const line = window.innerHeight * 0.35;
+        let current = -1;
+        sections.forEach((sec, i) => { if (sec && sec.getBoundingClientRect().top <= line) current = i; });
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) current = links.length - 1;
+        links.forEach((a, i) => i === current ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
+      };
+      window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+      window.addEventListener('resize', update);
+      update();
+    })();
   </script>
 </body>
 

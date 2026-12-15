@@ -24,7 +24,7 @@ A backend developer who already knows logistics business rules from inside: sinc
 
 ## Capabilities and Constraints
 
-- Target role: Desenvolvedor Júnior na TOTVS (named on the page, as in the résumé).
+- Target role: Desenvolvedor Júnior Full Cycle (the label used everywhere on the page: tab title, meta description, role line, objective). TOTVS is no longer named on the page, by the user's decision (2026-12-09).
 - Software projects are the lead: GoLog (TCC), Gulositos, EcoDrive (team project).
 - Power BI work at Nestlé stays as a secondary, compact section.
 - Language: Brazilian Portuguese.
