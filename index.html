@@ -8,7 +8,7 @@
   <meta name="description"
     content="Portfólio de Jonathan Alves, desenvolvedor júnior full cycle com Java, Spring Boot e React. Projetos GoLog, Gulositos e EcoDrive." />
   <link rel="preload" href="assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="css/style.css?v=30" />
+  <link rel="stylesheet" href="css/style.css?v=32" />
 </head>
 
 <body>
@@ -55,8 +55,8 @@
     <div class="wrap topbar__inner">
       <a class="topbar__name" href="#inicio">Jonathan Alves</a>
       <nav aria-label="Seções">
-        <a href="#projetos">Projetos</a>
-        <a href="#bi">BI</a>
+        <a href="#projetos">Software</a>
+        <a href="#bi">Power Platform</a>
         <a href="#experiencia">Experiência</a>
         <a href="#stack">Stack</a>
         <a href="#contato">Contato</a>
@@ -69,13 +69,15 @@
     <section class="hero wrap">
       <div class="hero__text">
         <h1>Jonathan Alves</h1>
-        <p class="hero__role">Desenvolvedor Júnior Full Cycle · Java, Spring Boot, SQL e Cloud</p>
-        <p class="hero__pitch">Desenvolvo aplicações com Java, Spring Boot, APIs REST, PostgreSQL e Docker, com deploy em
+        <p class="hero__role">Desenvolvedor Júnior · Java, Spring Boot, SQL, Cloud, Power Platform e
+          Logística</p>
+        <p class="hero__pitch">Desenvolvo aplicações com Java, Spring Boot, APIs REST, PostgreSQL e Docker, com deploy
+          em
           nuvem e desenvolvimento de interfaces em React.</p>
-        <p class="hero__pitch">Desde 2022, atuo na Nestlé com os módulos (WM/MM) do SAP ERP, automação de processos e BI,
-          acumulando experiência prática em logística, Supply Chain e regras de negócio. Essa vivência me permite
-          compreender as necessidades operacionais, levantar requisitos e transformar desafios reais em soluções de
-          software de ponta a ponta.</p>
+        <p class="hero__pitch">Desde 2022 atuo na Nestlé com SAP ERP (módulos MM e WM) e soluções com Power Platform
+          (Power Apps, Power Automate e Power BI). Essa experiência em logística e Supply Chain me permite entender a
+          necessidade do negócio, levantar requisitos e transformar processos manuais em aplicativos, fluxos
+          automatizados e relatórios que apoiam a tomada de decisão.</p>
         <div class="hero__actions">
           <a class="btn btn--primary" href="#projetos">Ver projetos
             <svg class="ico" aria-hidden="true">
@@ -114,7 +116,7 @@
     <section class="section" id="projetos" aria-labelledby="projetos-titulo">
       <div class="wrap">
         <header class="section__head">
-          <h2 id="projetos-titulo">Projetos</h2>
+          <h2 id="projetos-titulo">Software</h2>
           <p>Sistemas em que trabalhei do levantamento de requisitos ao desenvolvimento e deploy, sozinho ou em
             equipe.</p>
         </header>
@@ -123,18 +125,21 @@
         <article class="project project--featured" aria-labelledby="golog-titulo">
           <div class="project__body">
             <h3 id="golog-titulo">GoLog</h3>
-            <p class="project__meta"><span>TCC em equipe</span><span>API REST e back-end</span></p>
+            <p class="project__meta"><span>TCC em equipe</span><span>Desenvolvimento de Software</span></p>
             <p class="project__lede">Plataforma de logística e monitoramento: realiza o planejamento logístico com rotas
               otimizadas para a frota, acompanha cada viagem e compara o planejado com o executado.</p>
             <ul class="project__points">
-              <li>Desenvolvi, em equipe, a plataforma que permite a uma transportadora cadastrar frota, cargas e entregas
+              <li>Desenvolvi, em equipe, a plataforma que permite a uma transportadora cadastrar frota, cargas e
+                entregas
                 e planejar as rotas, integrada a um portal web e ao aplicativo do motorista.</li>
-              <li>Automatizei o planejamento de rotas com vários veículos e cargas, respeitando peso, volume, horários de
+              <li>Automatizei o planejamento de rotas com vários veículos e cargas, respeitando peso, volume, horários
+                de
                 entrega, escala de trabalho e tipo de carga. O sistema identifica as entregas que não cabem na rota e
                 informa o motivo.</li>
               <li>Criei o acompanhamento de custo, tempo e cumprimento de horários (SLA) de cada entrega, com a chegada
                 registrada automaticamente, comparando o planejado com o executado.</li>
-              <li>Validei a solução em 5 cenários, do motofrete de 12&nbsp;kg ao caminhão refrigerado de 22&nbsp;t, sem alterar o
+              <li>Validei a solução em 5 cenários, do motofrete de 12&nbsp;kg ao caminhão refrigerado de 22&nbsp;t, sem
+                alterar o
                 sistema. A distância executada ficou entre 7,1% abaixo e 14% acima da planejada, e o custo do caminhão
                 diferiu só 0,3% do estimado.</li>
             </ul>
@@ -173,8 +178,9 @@
                     <use href="#i-arrow" />
                   </svg>Ampliar</span>
               </a>
-              <figcaption class="gallery__caption" aria-live="polite"><span class="gallery__index"><b>1</b> / 12</span><span
-                  class="gallery__text">Entrega final do TCC: avaliada com nota 10 pela banca.</span></figcaption>
+              <figcaption class="gallery__caption" aria-live="polite"><span class="gallery__index"><b>1</b> /
+                  12</span><span class="gallery__text">Entrega final do TCC: avaliada com nota 10 pela banca.</span>
+              </figcaption>
             </figure>
             <ul class="gallery__thumbs" role="list" style="--cols: 6">
               <li><button type="button" aria-pressed="true"
@@ -182,14 +188,13 @@
                   data-src="img/golog/0_nota.png" data-w="824" data-h="1600"
                   data-caption="Entrega final do TCC: avaliada com nota 10 pela banca.">
                   <img src="img/golog/0_nota.png" alt="" loading="lazy" /></button></li>
-              <li><button type="button" aria-pressed="false"
-                  aria-label="Imagem 2: GoLog: telemetria da frota no mapa"
+              <li><button type="button" aria-pressed="false" aria-label="Imagem 2: GoLog: telemetria da frota no mapa"
                   data-src="img/golog/1_telemetriaGoLog.png" data-w="1863" data-h="934"
                   data-caption="Telemetria: frota em rota no mapa, em tempo real.">
                   <img src="img/golog/1_telemetriaGoLog.png" alt="" loading="lazy" /></button></li>
               <li><button type="button" aria-pressed="false"
-                  aria-label="Imagem 3: GoLog: tela de otimizar e planejar rotas"
-                  data-src="img/golog/2_otimização.png" data-w="782" data-h="846"
+                  aria-label="Imagem 3: GoLog: tela de otimizar e planejar rotas" data-src="img/golog/2_otimização.png"
+                  data-w="782" data-h="846"
                   data-caption="Otimização de rotas: perfil de custos, estratégia, remessas e escalas selecionadas.">
                   <img src="img/golog/2_otimização.png" alt="" loading="lazy" /></button></li>
               <li><button type="button" aria-pressed="false"
@@ -203,8 +208,8 @@
                   data-caption="Regras, custos e morfologia de rota configuráveis por empresa.">
                   <img src="img/golog/4_regrasGoLog.png" alt="" loading="lazy" /></button></li>
               <li><button type="button" aria-pressed="false"
-                  aria-label="Imagem 6: GoLog: escalas de trabalho e jornadas"
-                  data-src="img/golog/5_escalaTrabalho.png" data-w="1864" data-h="936"
+                  aria-label="Imagem 6: GoLog: escalas de trabalho e jornadas" data-src="img/golog/5_escalaTrabalho.png"
+                  data-w="1864" data-h="936"
                   data-caption="Escalas de trabalho e jornadas de motoristas, veículos e turnos.">
                   <img src="img/golog/5_escalaTrabalho.png" alt="" loading="lazy" /></button></li>
               <li><button type="button" aria-pressed="false"
@@ -218,17 +223,15 @@
                   data-caption="App do motorista: rota, veículo, paradas no mapa e status de cada entrega.">
                   <img class="is-photo" src="img/golog/7_mobile2.png" alt="" loading="lazy" /></button></li>
               <li><button type="button" aria-pressed="false"
-                  aria-label="Imagem 9: GoLog: documentação da API no Swagger"
-                  data-src="img/golog/7_swagger.png" data-w="1864" data-h="944"
+                  aria-label="Imagem 9: GoLog: documentação da API no Swagger" data-src="img/golog/7_swagger.png"
+                  data-w="1864" data-h="944"
                   data-caption="Documentação da API no Swagger: autenticação JWT e multi-tenant.">
                   <img src="img/golog/7_swagger.png" alt="" loading="lazy" /></button></li>
-              <li><button type="button" aria-pressed="false"
-                  aria-label="Imagem 10: GoLog: diagrama de arquitetura"
+              <li><button type="button" aria-pressed="false" aria-label="Imagem 10: GoLog: diagrama de arquitetura"
                   data-src="img/golog/8_arquiteturaGoLog.png" data-w="1635" data-h="1058"
                   data-caption="Arquitetura: API Spring Boot e PostgreSQL em Docker Compose na Oracle Cloud.">
                   <img src="img/golog/8_arquiteturaGoLog.png" alt="" loading="lazy" /></button></li>
-              <li><button type="button" aria-pressed="false"
-                  aria-label="Imagem 11: GoLog: modelo do banco de dados"
+              <li><button type="button" aria-pressed="false" aria-label="Imagem 11: GoLog: modelo do banco de dados"
                   data-src="img/golog/9_gologdb.png" data-w="1794" data-h="1149"
                   data-caption="Modelo relacional do banco de dados.">
                   <img src="img/golog/9_gologdb.png" alt="" loading="lazy" /></button></li>
@@ -245,8 +248,9 @@
         <article class="project project--featured" aria-labelledby="gulositos-titulo">
           <div class="project__body">
             <h3 id="gulositos-titulo">Gulositos</h3>
-            <p class="project__meta"><span>Projeto individual</span><span>API, banco e deploy</span></p>
-            <p class="project__lede">Sistema web de gestão comercial para uma doceria: do cadastro de insumos e custos até o
+            <p class="project__meta"><span>Projeto individual</span><span>Desenvolvimento de Software</span></p>
+            <p class="project__lede">Sistema web de gestão comercial para uma doceria: do cadastro de insumos e custos
+              até o
               preço de produção e venda, com gestão de estoque.</p>
             <ul class="project__points">
               <li>API REST com cadastro de produtos, insumos, fornecedores, clientes, estoque e vendas.</li>
@@ -274,8 +278,8 @@
                     <use href="#i-arrow" />
                   </svg>Ampliar</span>
               </a>
-              <figcaption class="gallery__caption" aria-live="polite"><span class="gallery__index"><b>1</b> / 6</span><span
-                  class="gallery__text">Tela de login do sistema.</span></figcaption>
+              <figcaption class="gallery__caption" aria-live="polite"><span class="gallery__index"><b>1</b> /
+                  6</span><span class="gallery__text">Tela de login do sistema.</span></figcaption>
             </figure>
             <ul class="gallery__thumbs" role="list" style="--cols: 6">
               <li><button type="button" aria-pressed="true" aria-label="Imagem 1: Gulositos: tela de login"
@@ -383,8 +387,8 @@
     <section class="section section--tint" id="bi" aria-labelledby="bi-titulo">
       <div class="wrap">
         <header class="section__head">
-          <h2 id="bi-titulo">BI e automação na Nestlé</h2>
-          <p>Painéis em Power BI, aplicativos em Power Apps e automações em Python e Power Automate.</p>
+          <h2 id="bi-titulo">Power Platform na Nestlé</h2>
+          <p>Painéis em Power BI, aplicativos em Power Apps e automação com Power Automate.</p>
         </header>
         <ul class="bi" role="list">
           <li>
@@ -574,11 +578,12 @@
             </div>
             <p class="entry__role">Assistente de Depósito Pleno, processos logísticos · Araras/SP</p>
             <ul>
-              <li>Desenvolvo BI, aplicativos em Power Apps e automações em Python, reduzindo processos manuais, melhorando
-                os controles internos e apoiando decisões operacionais baseadas em dados.</li>
+              <li>Desenvolvo soluções com Power Platform e automações com Python, reduzindo processos manuais,
+                melhorando os controles internos e apoiando decisões operacionais baseadas em dados.</li>
               <li>Opero processos no SAP ERP (WM/MM): recebimento, abastecimento de linhas, estoque, logística reversa,
                 expedição, faturamento, gestão de pátio e transporte.</li>
-              <li>Capacito colaboradores júnior no sistema SAP (WM/MM), abrangendo processos operacionais e procedimentos
+              <li>Capacito colaboradores júnior no sistema SAP (WM/MM), abrangendo processos operacionais e
+                procedimentos
                 logísticos, garantindo a correta execução das atividades e a padronização dos processos.</li>
             </ul>
           </div>
@@ -622,7 +627,7 @@
           </div>
           <div>
             <dt>Banco de dados</dt>
-            <dd>PostgreSQL, SQL, modelagem relacional</dd>
+            <dd>PostgreSQL, modelagem relacional</dd>
           </div>
           <div>
             <dt>Front-end e mobile</dt>
@@ -630,12 +635,11 @@
           </div>
           <div>
             <dt>DevOps e cloud</dt>
-            <dd>Docker, Docker Compose, NGINX, Linux, Git/GitHub, Oracle Cloud, AWS (em preparação para o Cloud
-              Practitioner)</dd>
+            <dd>Docker, Docker Compose, NGINX, Linux, Git/GitHub, Oracle Cloud, AWS</dd>
           </div>
           <div>
             <dt>ERP, dados e automação</dt>
-            <dd>SAP MM e WM, Python e Power Automate</dd>
+            <dd>SAP MM e WM, Python</dd>
           </div>
           <div>
             <dt>Power Platform</dt>
@@ -643,7 +647,7 @@
           </div>
           <div>
             <dt>IA no desenvolvimento</dt>
-            <dd>Claude Code e Copilot como apoio a desenvolvimento, documentação e pesquisa</dd>
+            <dd>Claude, Claude Code e Copilot como apoio a desenvolvimento e pesquisa</dd>
           </div>
         </dl>
       </div>
